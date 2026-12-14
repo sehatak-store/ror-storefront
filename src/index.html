@@ -10,6 +10,32 @@
       name="description"
       content="ROR — قهوة مختصة مصرية: تحميص طازج أسبوعيًا، شحن لكل المحافظات في 2–5 أيام، وتقييم SCA 83+."
     />
+    <script>
+      /* Runs before the first paint: a weak device gets the light design from
+         the start instead of rendering heavy and then stripping effects off.
+         Signals only, no user-agent sniffing. */
+      (function () {
+        try {
+          var nav = navigator;
+          var conn = nav.connection || {};
+          var memory = typeof nav.deviceMemory === 'number' ? nav.deviceMemory : 8;
+          var cores = typeof nav.hardwareConcurrency === 'number' ? nav.hardwareConcurrency : 8;
+          var net = conn.effectiveType || '';
+          var slowLink =
+            conn.saveData === true || net === 'slow-2g' || net === '2g' || net === '3g';
+          /* Low-end means both low: plenty of mid-range phones report four
+             cores and run the full design perfectly well. */
+          var weak = memory <= 2 || cores <= 2 || (memory <= 4 && cores <= 4);
+          var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          document.documentElement.setAttribute(
+            'data-device',
+            slowLink || weak || calm ? 'lite' : 'full',
+          );
+        } catch (error) {
+          document.documentElement.setAttribute('data-device', 'full');
+        }
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
     <link

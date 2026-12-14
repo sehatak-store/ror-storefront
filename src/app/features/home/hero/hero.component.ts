@@ -13,6 +13,7 @@ import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 import { ConfigService } from '@core/config/config.service';
 import { FormatService } from '@core/i18n/format.service';
 import { LanguageService } from '@core/i18n/language.service';
+import { DeviceCapabilityService } from '@core/platform/device-capability.service';
 import { MotionService } from '@core/platform/motion.service';
 import { IconComponent } from '@shared/ui/icon/icon.component';
 
@@ -54,10 +55,25 @@ export class HeroComponent {
     const document = inject(DOCUMENT);
     const destroyRef = inject(DestroyRef);
     const motion = inject(MotionService);
+    const capability = inject(DeviceCapabilityService);
 
     afterNextRender(() => {
       const view = document.defaultView;
-      if (!view || motion.reducedMotion() || !motion.finePointer()) {
+      if (!view) {
+        return;
+      }
+
+      // Weak devices: the smallest photograph, and no pointer parallax at all.
+      if (capability.lite()) {
+        const photo = host.nativeElement.querySelector<HTMLImageElement>('.hero__photo');
+        if (photo) {
+          photo.srcset = '/assets/mock/hero/hero-pour-grade-480.webp 480w';
+          photo.sizes = '90vw';
+        }
+        return;
+      }
+
+      if (motion.reducedMotion() || !motion.finePointer()) {
         return;
       }
 

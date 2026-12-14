@@ -57,7 +57,9 @@
 
 .hero__photo {
   object-fit: cover;
-  filter: saturate(1.05) contrast(1.02);
+  /* The saturation/contrast grade is baked into the WebP files. Applying it as
+     a CSS filter put the photograph on its own composited layer, which is what
+     showed up as horizontal stripes on a weak mobile GPU. */
   transform: scale(1.03);
 }
 

@@ -2,7 +2,7 @@ import type { ImageLoader } from '@angular/common';
 
 /** Widths that exist on disk for the two hero photographs. */
 const PHOTO_WIDTHS = new Set([480, 768, 1080]);
-const PHOTO = /^\/assets\/mock\/hero\/(hero-pour|beans)\.webp$/;
+const PHOTO = /^\/assets\/mock\/hero\/(hero-pour|hero-pour-grade|beans)\.webp$/;
 
 /**
  * Local image loader: turns `ngSrcset="480w, 768w, 1080w"` into the files we
