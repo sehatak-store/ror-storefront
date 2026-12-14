@@ -1,0 +1,15 @@
+# Angular / Node
+/node_modules
+/dist
+/.angular/cache
+/coverage
+*.log
+
+# Environment & secrets
+.env
+.env.local
+/src/environments/prime-license.generated.ts
+
+# Editors / OS
+.DS_Store
+Thumbs.db

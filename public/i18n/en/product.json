@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "{{name}} — Single Origin Coffee | ROR",
+    "description": "{{name}} from {{origin}}: {{notes}}. Roasted weekly in Cairo, SCA {{score}}, available in ¼, ½ and 1 kg with your choice of grind."
+  },
+  "back": "Back to the shop",
+  "origin": "Origin",
+  "process": "Process",
+  "roast": "Roast",
+  "score": "SCA score",
+  "notesTitle": "In the cup",
+  "detailsTitle": "Lot details",
+  "size": "Bag size",
+  "grind": "Grind",
+  "grindOptions": {
+    "whole": "Whole bean",
+    "espresso": "Espresso",
+    "filter": "Filter",
+    "moka": "Moka / Turkish"
+  },
+  "addToCart": "Add to cart",
+  "added": "Added to cart",
+  "addedHint": "Open the cart to review your bag.",
+  "shipping": "Roasted Sunday · dispatched within 48 hours · 2–5 days nationwide",
+  "brew": {
+    "title": "Our house recipe",
+    "body": "18 g coffee · 300 g water at 93 °C · 2:45 total. Bloom for 40 seconds, then pour in two gentle circles."
+  },
+  "notFound": {
+    "title": "This lot has sold out",
+    "body": "The coffee you followed is no longer on the shelf. Browse this week’s eight origins instead."
+  }
+}

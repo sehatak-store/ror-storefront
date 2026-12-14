@@ -1,0 +1,33 @@
+<ror-page-hero
+  [eyebrow]="'content.policy.' + policy() + '.eyebrow' | transloco"
+  [title]="'content.policy.' + policy() + '.title' | transloco"
+  [body]="'content.policy.' + policy() + '.body' | transloco"
+/>
+
+<section class="policy section">
+  <div class="container policy__layout">
+    <div class="policy__sections">
+      @for (section of sections(); track section.id) {
+        <article class="policy__section surface">
+          <h2>{{ section.title }}</h2>
+          <p>{{ section.body }}</p>
+        </article>
+      }
+    </div>
+
+    <aside class="policy__aside surface">
+      <span class="policy__icon" aria-hidden="true">
+        <ror-icon name="mail" [size]="22" />
+      </span>
+      <h2>{{ 'content.faq.stillTitle' | transloco }}</h2>
+      <p>{{ 'content.faq.stillBody' | transloco }}</p>
+      <a class="btn btn--primary btn--sm" [routerLink]="contactLink()">
+        {{ 'content.faq.contact' | transloco }}
+        <ror-icon class="icon-arrow" name="arrow" [size]="16" />
+      </a>
+      <a class="policy__home" [routerLink]="homeLink()">
+        {{ 'core.actions.backHome' | transloco }}
+      </a>
+    </aside>
+  </div>
+</section>

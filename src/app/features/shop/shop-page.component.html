@@ -1,0 +1,115 @@
+<ror-page-hero
+  [eyebrow]="'shop.hero.eyebrow' | transloco"
+  [title]="'shop.hero.title' | transloco"
+  [body]="'shop.hero.body' | transloco"
+/>
+
+<section class="shop section">
+  <div class="container">
+    <div class="shop__bar">
+      <label class="shop__search">
+        <span class="sr-only">{{ 'shop.filters.searchLabel' | transloco }}</span>
+        <input
+          type="search"
+          [value]="facade.search()"
+          [placeholder]="'shop.filters.searchPlaceholder' | transloco"
+          (input)="onSearch($event)"
+        />
+        <ror-icon name="bean" [size]="17" />
+      </label>
+
+      <div class="shop__sort">
+        <span>{{ 'shop.filters.sortLabel' | transloco }}</span>
+        <p-select
+          styleClass="shop__select"
+          size="small"
+          [options]="sortOptions()"
+          optionLabel="label"
+          optionValue="value"
+          [ngModel]="facade.sort()"
+          (onChange)="onSort($event.value)"
+          [ariaLabel]="'shop.filters.sortLabel' | transloco"
+        />
+      </div>
+
+      @if (facade.search() || facade.sort() !== 'featured') {
+        <button class="shop__clear" type="button" (click)="facade.clear()">
+          {{ 'shop.filters.clear' | transloco }}
+        </button>
+      }
+    </div>
+
+    @if (facade.error()) {
+      <div class="shop__state surface">
+        <h2>{{ 'shop.error.title' | transloco }}</h2>
+        <p>{{ 'shop.error.body' | transloco }}</p>
+        <button class="btn btn--primary" type="button" (click)="facade.retry()">
+          {{ 'shop.error.retry' | transloco }}
+        </button>
+      </div>
+    } @else if (facade.loading()) {
+      <div class="shop__grid" aria-busy="true">
+        @for (item of [1, 2, 3, 4, 5, 6]; track item) {
+          <div class="shop__skeleton surface" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        }
+      </div>
+    } @else if (!facade.hasResults()) {
+      <div class="shop__state surface">
+        <h2>{{ 'shop.empty.title' | transloco }}</h2>
+        <p>{{ 'shop.empty.body' | transloco }}</p>
+        <button class="btn btn--outline" type="button" (click)="facade.clear()">
+          {{ 'shop.filters.clear' | transloco }}
+        </button>
+      </div>
+    } @else {
+      <p class="shop__count">
+        {{ 'shop.results.count' | transloco: { count: facade.total() } }}
+        @if (facade.pages() > 1) {
+          <span
+            >·
+            {{
+              'shop.results.page' | transloco: { page: facade.page(), pages: facade.pages() }
+            }}</span
+          >
+        }
+      </p>
+
+      <div class="shop__grid">
+        @for (product of facade.products(); track product.id) {
+          <ror-product-card [product]="product" />
+        }
+      </div>
+
+      @if (facade.pages() > 1) {
+        <nav
+          class="shop__pager"
+          [attr.aria-label]="
+            'shop.results.page' | transloco: { page: facade.page(), pages: facade.pages() }
+          "
+        >
+          <button
+            class="btn btn--outline btn--sm"
+            type="button"
+            [disabled]="facade.page() === 1"
+            (click)="facade.setPage(facade.page() - 1)"
+          >
+            {{ 'shop.pagination.prev' | transloco }}
+          </button>
+          <span aria-current="page">{{ facade.page() }} / {{ facade.pages() }}</span>
+          <button
+            class="btn btn--outline btn--sm"
+            type="button"
+            [disabled]="facade.page() === facade.pages()"
+            (click)="facade.setPage(facade.page() + 1)"
+          >
+            {{ 'shop.pagination.next' | transloco }}
+          </button>
+        </nav>
+      }
+    }
+  </div>
+</section>

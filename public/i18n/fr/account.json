@@ -1,0 +1,30 @@
+{
+  "seo": {
+    "title": "Votre compte | ROR Café de spécialité",
+    "description": "Connectez-vous à votre compte ROR pour recommander vos cafés préférés, suivre les livraisons et garder vos moutures."
+  },
+  "title": "Votre compte",
+  "lede": "Recommandez votre dernier sachet en deux clics, gardez vos adresses et retrouvez chaque torréfaction essayée.",
+  "login": {
+    "title": "Connexion",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "demo": "Mode démo : n’importe quel e-mail avec un mot de passe de 6 caractères minimum fonctionne.",
+    "error": "Vérifiez votre e-mail et votre mot de passe."
+  },
+  "logged": {
+    "title": "Bon retour, {{name}}",
+    "body": "Vos préférences sont prêtes pour la prochaine torréfaction. L’historique apparaîtra ici une fois l’API connectée.",
+    "signOut": "Se déconnecter",
+    "orders": "Historique",
+    "noOrders": "Aucune commande pour l’instant — votre premier sachet vous attend.",
+    "cta": "Voir le café de la semaine"
+  },
+  "benefits": {
+    "title": "Pourquoi un compte ?",
+    "one": "Enregistrez vos moutures et adresses.",
+    "two": "Recommandez un lot avant qu’il ne soit épuisé.",
+    "three": "Gardez vos factures pour votre café ou bureau."
+  }
+}

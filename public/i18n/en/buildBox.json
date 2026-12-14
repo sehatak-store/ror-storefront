@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Build Your Own Coffee Box | ROR",
+    "description": "Pick four single-origin coffees, choose your bag size and grind, and ROR roasts them together for one delivery across Egypt."
+  },
+  "hero": {
+    "eyebrow": "Build your box",
+    "title": "Four bags. Your rules.",
+    "body": "Choose any four coffees. We roast them on the same Sunday, pack them together and apply 15% off the beans."
+  },
+  "steps": {
+    "beans": "1. Pick four coffees",
+    "size": "2. Choose a size",
+    "grind": "3. Choose a grind"
+  },
+  "selected": "{{count}} of 4 selected",
+  "sizeLabel": "Bag size",
+  "grindLabel": "Grind",
+  "summary": {
+    "title": "Your box",
+    "subtotal": "Beans subtotal",
+    "discount": "Build-your-box saving",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "empty": "Pick your first coffee to see the price."
+  },
+  "add": "Add four bags to cart",
+  "added": "Your box is in the cart",
+  "needMore": "Choose {{count}} more to complete the box.",
+  "grindOptions": {
+    "whole": "Whole bean",
+    "espresso": "Espresso",
+    "filter": "Filter",
+    "moka": "Moka / Turkish"
+  }
+}

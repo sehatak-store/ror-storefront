@@ -1,0 +1,266 @@
+{
+  "b2b": {
+    "seo": {
+      "title": "Café en gros pour cafés et bureaux | ROR Pro",
+      "description": "ROR fournit aux cafés, restaurants et bureaux égyptiens un café mono-origine torréfié chaque semaine, des conseils recettes et des tarifs pro."
+    },
+    "hero": {
+      "eyebrow": "ROR pour les pros",
+      "title": "Un meilleur café, sans deviner.",
+      "body": "Torréfactions hebdomadaires, recettes constantes et une équipe qui répond au téléphone. Nous livrons cafés, boulangeries et bureaux partout en Égypte."
+    },
+    "benefitsTitle": "Ce que reçoivent nos partenaires",
+    "benefits": {
+      "one": {
+        "title": "Tarifs pro",
+        "body": "Tarifs dégressifs dès 10 kg par mois, prix fixe pour la saison."
+      },
+      "two": {
+        "title": "Réglage des recettes",
+        "body": "Nous réglons votre moulin et laissons une recette plastifiée au bar."
+      },
+      "three": {
+        "title": "Livraisons fiables",
+        "body": "Tournées planifiées au Caire, à Gizeh et à Alexandrie, livraison ailleurs par transporteur."
+      }
+    },
+    "form": {
+      "title": "Demander un devis",
+      "business": "Nom de l’établissement",
+      "name": "Nom du contact",
+      "email": "E-mail professionnel",
+      "phone": "Numéro de mobile",
+      "volume": "Volume mensuel",
+      "volumeOptions": {
+        "small": "10–25 kg",
+        "medium": "25–75 kg",
+        "large": "75 kg et plus"
+      },
+      "message": "Parlez-nous de votre café ou bureau",
+      "submit": "Envoyer la demande",
+      "sending": "Envoi…"
+    },
+    "errors": {
+      "required": "Veuillez remplir les champs obligatoires.",
+      "email": "Saisissez un e-mail professionnel valide.",
+      "failed": "La demande n’a pas pu être envoyée. Réessayez."
+    },
+    "success": {
+      "title": "Demande reçue",
+      "body": "Référence {{reference}}. Notre équipe pro répond sous un jour ouvré.",
+      "again": "Envoyer une autre demande"
+    }
+  },
+  "courses": {
+    "seo": {
+      "title": "Formations barista et café au Caire | ROR",
+      "description": "Ateliers extraction, espresso et sensoriel chez ROR au Caire. Petits groupes, matériel professionnel et formateurs SCA."
+    },
+    "hero": {
+      "eyebrow": "Apprendre avec ROR",
+      "title": "Le café est un métier. Pratiquons-le.",
+      "body": "Trois formations en petits groupes au Caire, sur le matériel que nous utilisons chaque jour. Aucune expérience requise pour la première."
+    },
+    "levels": {
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "pro": "Professionnel"
+    },
+    "duration": "{{hours}} heures",
+    "seats": "{{count}} places",
+    "next": "Prochaine session · {{date}}",
+    "price": "{{price}} par personne",
+    "book": "Réserver une place",
+    "form": {
+      "course": "Formation",
+      "name": "Votre nom",
+      "email": "E-mail"
+    },
+    "success": {
+      "title": "Réservation reçue",
+      "body": "Référence {{reference}}. Nous vous écrirons pour confirmer votre place et l’horaire de la session.",
+      "again": "Réserver une autre place"
+    },
+    "booked": "Demande de réservation envoyée",
+    "empty": {
+      "title": "Le prochain calendrier se prépare",
+      "body": "Laissez votre e-mail sur la page contact et nous annoncerons les dates en premier."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "Notre histoire | ROR Café de spécialité au Caire",
+      "description": "ROR est un torréfacteur de spécialité au Caire fondé sur des torréfactions hebdomadaires, des origines transparentes et une idée simple : le café frais mérite chaque table égyptienne."
+    },
+    "hero": {
+      "eyebrow": "Notre histoire",
+      "title": "Nous avons commencé avec un torréfacteur et une idée tenace.",
+      "body": "Que le café en Égypte pouvait être aussi frais, traçable et délicieux qu’ailleurs — sans la marge d’importation."
+    },
+    "storyTitle": "D’une cuisine de Zamalek à votre tasse",
+    "story": {
+      "one": "ROR a commencé en 2021 avec un torréfacteur d’essai de 3 kg, un carnet d’origines et un groupe d’amis qui voulaient meilleur café. Nous avons vendu les premiers sachets aux voisins en gardant la date de torréfaction sur chaque étiquette.",
+      "two": "Aujourd’hui nous torréfions chaque semaine au Caire, dégustons chaque lot avant expédition et publions le score SCA et le procédé de chaque café. Nous achetons toujours de petits lots et écrivons toujours la date à la main.",
+      "three": "Notre promesse est simple : mono-origines, notes honnêtes, une torréfaction que l’on goûte et une équipe que l’on peut appeler. Si un sachet ne va pas, nous le corrigeons."
+    },
+    "valuesTitle": "Ce sur quoi nous ne transigeons pas",
+    "values": {
+      "fresh": {
+        "title": "La fraîcheur d’abord",
+        "body": "Nous torréfions à la commande chaque dimanche. Rien n’attend en entrepôt pour une campagne."
+      },
+      "origin": {
+        "title": "Origines nommées",
+        "body": "Chaque lot indique la ferme, le procédé et le score. Pas de récit anonyme de « mélange maison »."
+      },
+      "people": {
+        "title": "Les gens avant le volume",
+        "body": "Petites équipes, prix justes et relations durables avec les importateurs de confiance."
+      }
+    },
+    "cta": "Venez goûter la différence"
+  },
+  "faq": {
+    "seo": {
+      "title": "FAQ café — Livraison, mouture et conservation | ROR",
+      "description": "Réponses sur les délais ROR, le paiement à la livraison, les moutures, les dates de torréfaction, les abonnements et le wholesale en Égypte."
+    },
+    "hero": {
+      "eyebrow": "Bonnes questions",
+      "title": "Tout ce que vous vouliez demander sur votre sachet.",
+      "body": "Livraison, mouture, conservation et wholesale — les réponses courtes. Toujours bloqué ? Appelez-nous."
+    },
+    "q1": "Quand torréfiez-vous et expédiez-vous ?",
+    "a1": "Nous torréfions chaque dimanche et expédions lundi et mardi. Les commandes passées avant samedi 18 h rejoignent la torréfaction de la semaine.",
+    "q2": "Combien de temps prend la livraison ?",
+    "a2": "Le Caire et Gizeh en 1 à 2 jours ouvrés ; le reste de l’Égypte en 2 à 5 jours ouvrés. Nous vous appelons avant le passage du livreur.",
+    "q3": "Puis-je payer à la livraison ?",
+    "a3": "Oui. Le paiement à la livraison est disponible dans tous les gouvernorats. Le livreur encaisse le total exact, sans frais cachés.",
+    "q4": "Quelle mouture choisir ?",
+    "a4": "Les grains entiers se conservent le mieux. Choisissez espresso pour une machine à pression, filtre pour V60/Chemex, et moka/turc pour une cafetière italienne ou un cezve.",
+    "q5": "Comment conserver mon café ?",
+    "a5": "Gardez le sachet fermé, à l’abri de la lumière et de la chaleur, et consommez-le dans les quatre à six semaines après la torréfaction. La valve fait le reste.",
+    "q6": "Proposez-vous des abonnements ou du wholesale ?",
+    "a6": "Pas d’engagement aujourd’hui — les boxes sont ponctuelles. Pour les cafés et bureaux, demandez un devis B2B et nous construirons un planning hebdomadaire.",
+    "stillTitle": "Une autre question ?",
+    "stillBody": "Notre équipe répond sur WhatsApp aux heures d’ouverture, ou par e-mail sous un jour.",
+    "contact": "Nous écrire"
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact ROR — Café au Caire | Téléphone, WhatsApp et e-mail",
+      "description": "Parlez à l’équipe ROR à Zamalek, au Caire. Appelez, écrivez sur WhatsApp ou par e-mail pour les commandes, le wholesale, les formations et la livraison."
+    },
+    "hero": {
+      "eyebrow": "Nous écrire",
+      "title": "Une vraie personne, de l’autre côté de la tasse.",
+      "body": "Une question sur une commande, un compte café ou une formation ? Envoyez un message, nous répondons sous un jour ouvré."
+    },
+    "channels": {
+      "title": "Nous joindre directement",
+      "phone": "Appeler la torréfaction",
+      "whatsapp": "Écrire sur WhatsApp",
+      "email": "Écrire à l’équipe",
+      "visit": "Visiter la torréfaction",
+      "hours": "Horaires"
+    },
+    "form": {
+      "title": "Envoyer un message",
+      "name": "Votre nom",
+      "email": "E-mail",
+      "phone": "Mobile (facultatif)",
+      "topic": "Sujet",
+      "topics": {
+        "order": "Une commande",
+        "wholesale": "Wholesale / B2B",
+        "courses": "Formations",
+        "other": "Autre chose"
+      },
+      "message": "Message",
+      "submit": "Envoyer le message",
+      "sending": "Envoi…"
+    },
+    "errors": {
+      "required": "Ajoutez votre nom, un e-mail valide et un message.",
+      "failed": "Le message n’a pas pu être envoyé. Réessayez ou appelez-nous."
+    },
+    "success": {
+      "title": "Message envoyé",
+      "body": "Référence {{reference}}. Nous répondrons à votre e-mail sous un jour ouvré.",
+      "again": "Envoyer un autre message"
+    }
+  },
+  "policy": {
+    "shipping": {
+      "seoTitle": "Livraison | ROR",
+      "seoDescription": "Délais, frais et couverture du paiement à la livraison ROR partout en Égypte.",
+      "eyebrow": "Aide",
+      "title": "Livraison",
+      "body": "Torréfié dimanche, expédié sous 48 heures, livré partout en Égypte.",
+      "sections": {
+        "timing": {
+          "title": "Torréfaction et expédition",
+          "body": "Les commandes passées avant samedi 18 h sont torréfiées le dimanche et quittent la torréfaction lundi ou mardi."
+        },
+        "rates": {
+          "title": "Frais de livraison",
+          "body": "Frais transporteur fixes de 60 EGP. Livraison offerte dès 1 500 EGP après remises."
+        },
+        "coverage": {
+          "title": "Où nous livrons",
+          "body": "Tous les gouvernorats d’Égypte. Le Caire et Gizeh arrivent en 1 à 2 jours ouvrés ; ailleurs en 2 à 5."
+        },
+        "cod": {
+          "title": "Paiement à la livraison",
+          "body": "Payez le livreur en espèces à la réception. Aucune donnée bancaire n’est collectée en ligne."
+        }
+      }
+    },
+    "returns": {
+      "seoTitle": "Retours et échanges | ROR",
+      "seoDescription": "Que faire si votre café ROR arrive endommagé, erroné ou ne vous plaît pas.",
+      "eyebrow": "Aide",
+      "title": "Retours et échanges",
+      "body": "Le café est un aliment, mais un sachet erroné ou abîmé est à notre charge.",
+      "sections": {
+        "damaged": {
+          "title": "Commande abîmée ou erronée",
+          "body": "Écrivez-nous sous 48 heures avec une photo du sachet et votre numéro de commande. Nous remplaçons ou remboursons."
+        },
+        "taste": {
+          "title": "Pas votre tasse ?",
+          "body": "Dites-nous comment vous l’avez préparé. Si nous ne pouvons pas vous aider à le régler, nous trouverons un café à votre goût."
+        },
+        "opened": {
+          "title": "Sachets ouverts",
+          "body": "Pour des raisons d’hygiène, nous ne pouvons pas revendre un café ouvert, mais nous voulons vous écouter et corriger le tir."
+        }
+      }
+    },
+    "privacy": {
+      "seoTitle": "Politique de confidentialité | ROR",
+      "seoDescription": "Comment ROR collecte, utilise et protège les données partagées lors d’une commande ou d’un message.",
+      "eyebrow": "Mentions légales",
+      "title": "La confidentialité, simplement.",
+      "body": "Nous collectons le minimum nécessaire pour torréfier, livrer et accompagner votre commande.",
+      "sections": {
+        "data": {
+          "title": "Ce que nous collectons",
+          "body": "Nom, téléphone, adresse de livraison, e-mail facultatif et contenu de la commande. Nous ne stockons pas de numéros de carte car seul le paiement à la livraison est accepté."
+        },
+        "use": {
+          "title": "Comment nous l’utilisons",
+          "body": "Pour confirmer la commande, organiser la livraison, répondre au support et, avec accord uniquement, annoncer les torréfactions."
+        },
+        "sharing": {
+          "title": "Qui y a accès",
+          "body": "Notre transporteur reçoit le nom, le téléphone et l’adresse nécessaires à la livraison. Nous ne vendons ni ne louons les données."
+        },
+        "rights": {
+          "title": "Vos choix",
+          "body": "Écrivez à hello@ror.coffee pour accéder, corriger ou supprimer vos données. Le cookie ne retient que votre langue."
+        }
+      }
+    }
+  }
+}

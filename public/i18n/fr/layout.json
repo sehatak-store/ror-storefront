@@ -1,0 +1,60 @@
+{
+  "announcement": {
+    "aria": "Annonce de la boutique"
+  },
+  "header": {
+    "home": "ROR — Accueil",
+    "menuTitle": "Menu",
+    "menuSubtitle": "Café, boxes et ateliers.",
+    "openMenu": "Ouvrir le menu"
+  },
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "boxes": "Boxes",
+    "buildBox": "Composer sa box",
+    "b2b": "Pros",
+    "courses": "Ateliers",
+    "about": "Notre histoire",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "account": "Compte",
+    "cart": "Panier",
+    "checkout": "Paiement"
+  },
+  "footer": {
+    "shopTitle": "Boutique",
+    "companyTitle": "ROR",
+    "supportTitle": "Aide",
+    "contactTitle": "Écrivez-nous",
+    "shipping": "Livraison",
+    "returns": "Retours et échanges",
+    "privacy": "Confidentialité",
+    "payment": "Paiement à la livraison dans tous les gouvernorats.",
+    "copyright": "© {{year}} ROR — Tous droits réservés.",
+    "socialAria": "ROR sur {{network}}",
+    "whatsapp": "WhatsApp",
+    "callUs": "Appelez-nous",
+    "emailUs": "Écrivez-nous",
+    "madeIn": "Fabriqué au Caire avec du café mono-origine."
+  },
+  "bottomNav": {
+    "aria": "Navigation rapide"
+  },
+  "placeholder": {
+    "eyebrow": "Bientôt",
+    "title": "{{page}} arrive bientôt",
+    "body": "Nous préparons cette page. En attendant, explorez nos cafés ou écrivez-nous.",
+    "back": "Retour à l’accueil",
+    "seoTitle": "{{page}} — Bientôt | ROR",
+    "seoDescription": "La page {{page}} de ROR est en préparation. Découvrez la boutique ou contactez-nous."
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page n’existe pas",
+    "body": "Le lien est peut-être ancien, ou la page a déménagé. Revenons à la tasse.",
+    "cta": "Retour à l’accueil",
+    "seoTitle": "Page introuvable | ROR",
+    "seoDescription": "La page demandée est introuvable sur ROR."
+  }
+}

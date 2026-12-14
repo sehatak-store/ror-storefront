@@ -1,0 +1,28 @@
+{
+  "seo": {
+    "title": "Coffee Boxes & Gift Sets | ROR Egypt",
+    "description": "Curated ROR coffee boxes: four origins, espresso favourites, filter flights and gift sets. Roasted weekly in Cairo and delivered across Egypt."
+  },
+  "hero": {
+    "eyebrow": "Curated by our roasters",
+    "title": "A box for every kind of morning.",
+    "body": "Four ready-to-ship sets, each roasted together so the whole box peaks at the same time. No subscription required."
+  },
+  "badge": {
+    "bestSeller": "Best seller",
+    "new": "New harvest",
+    "limited": "Limited lot"
+  },
+  "card": {
+    "items": "{{count}} coffees",
+    "save": "Save {{amount}}",
+    "cta": "Add the box",
+    "added": "Box added",
+    "view": "What’s inside"
+  },
+  "inside": "Inside the box",
+  "empty": {
+    "title": "Boxes are resting",
+    "body": "The next bake lands on Sunday. Browse the beans while you wait."
+  }
+}

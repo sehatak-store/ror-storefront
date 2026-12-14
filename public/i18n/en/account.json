@@ -1,0 +1,30 @@
+{
+  "seo": {
+    "title": "Your Account | ROR Specialty Coffee",
+    "description": "Sign in to your ROR account to reorder favourite coffees, track deliveries and keep your grind preferences in one place."
+  },
+  "title": "Your account",
+  "lede": "Reorder your last bag in two taps, keep delivery details ready and see every roast you have tried.",
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "demo": "Mock mode: any email with a password of 6+ characters works.",
+    "error": "Check your email and password and try again."
+  },
+  "logged": {
+    "title": "Welcome back, {{name}}",
+    "body": "Your saved details are ready for the next roast. Order history will appear here once the API is connected.",
+    "signOut": "Sign out",
+    "orders": "Order history",
+    "noOrders": "No orders yet — your first bag is waiting.",
+    "cta": "Shop this week’s coffee"
+  },
+  "benefits": {
+    "title": "Why an account?",
+    "one": "Save grind and address preferences.",
+    "two": "Reorder a favourite lot before it sells out.",
+    "three": "Keep invoices for your café or office."
+  }
+}

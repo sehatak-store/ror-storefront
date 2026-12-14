@@ -1,0 +1,98 @@
+.faq__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 22rem);
+  gap: clamp(1.2rem, 3vw, 2.2rem);
+  align-items: start;
+}
+
+.faq__accordion {
+  display: block;
+}
+
+:host ::ng-deep .faq__accordion .p-accordionpanel {
+  margin-block-end: 0.65rem;
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  border-radius: 18px;
+  background: rgba(10, 24, 48, 0.45);
+}
+
+:host ::ng-deep .faq__accordion .p-accordionheader {
+  padding: 1rem 1.15rem;
+  color: var(--paper);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: start;
+}
+
+:host ::ng-deep .faq__accordion .p-accordionheader:hover {
+  background: var(--coral-soft);
+}
+
+:host ::ng-deep .faq__accordion .p-accordioncontent-content {
+  padding: 0 1.15rem 1.1rem;
+  color: var(--mist);
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+:host ::ng-deep .faq__accordion .p-accordionheader-toggle-icon {
+  color: var(--coral);
+}
+
+.faq__aside {
+  position: sticky;
+  inset-block-start: calc(var(--header-h) + 1rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 1.5rem;
+}
+
+.faq__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 3rem;
+  block-size: 3rem;
+  border: 1px solid var(--coral-line);
+  border-radius: 50%;
+  background: var(--coral-soft);
+  color: var(--coral);
+}
+
+.faq__aside h2 {
+  font-size: 1.2rem;
+}
+
+.faq__aside p {
+  color: var(--mist);
+  font-size: 0.87rem;
+  line-height: 1.7;
+}
+
+.faq__aside .btn {
+  margin-block-start: 0.4rem;
+}
+
+.faq__shop {
+  color: var(--mist-strong);
+  font-size: 0.82rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.faq__shop:hover {
+  color: var(--coral);
+}
+
+@media (max-width: 900px) {
+  .faq__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .faq__aside {
+    position: static;
+  }
+}

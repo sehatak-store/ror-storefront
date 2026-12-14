@@ -1,0 +1,266 @@
+{
+  "b2b": {
+    "seo": {
+      "title": "Wholesale Coffee for Cafés & Offices | ROR B2B",
+      "description": "ROR supplies Egyptian cafés, restaurants and offices with weekly-roasted single-origin coffee, equipment advice and wholesale pricing."
+    },
+    "hero": {
+      "eyebrow": "ROR for business",
+      "title": "Better coffee, without the guesswork.",
+      "body": "Weekly roast cycles, consistent recipes and a team that answers the phone. We supply cafés, bakeries and offices across Egypt."
+    },
+    "benefitsTitle": "What partners get",
+    "benefits": {
+      "one": {
+        "title": "Wholesale pricing",
+        "body": "Tiered pricing from 10 kg a month, with a fixed price for the season."
+      },
+      "two": {
+        "title": "Recipe support",
+        "body": "We dial in your grinder and leave a laminated recipe for the bar."
+      },
+      "three": {
+        "title": "Reliable delivery",
+        "body": "Scheduled drops to Cairo, Giza and Alexandria, with courier shipping elsewhere."
+      }
+    },
+    "form": {
+      "title": "Request a quote",
+      "business": "Business name",
+      "name": "Contact name",
+      "email": "Work email",
+      "phone": "Mobile number",
+      "volume": "Monthly volume",
+      "volumeOptions": {
+        "small": "10–25 kg",
+        "medium": "25–75 kg",
+        "large": "75 kg+"
+      },
+      "message": "Tell us about your café or office",
+      "submit": "Send request",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "required": "Please complete the required fields.",
+      "email": "Enter a valid work email.",
+      "failed": "The request could not be sent. Please try again."
+    },
+    "success": {
+      "title": "Request received",
+      "body": "Reference {{reference}}. Our wholesale team will reply within one working day.",
+      "again": "Send another request"
+    }
+  },
+  "courses": {
+    "seo": {
+      "title": "Barista & Coffee Courses in Cairo | ROR",
+      "description": "Hands-on brewing, espresso and sensory courses at ROR in Cairo. Small groups, professional equipment and SCA-trained instructors."
+    },
+    "hero": {
+      "eyebrow": "Learn with ROR",
+      "title": "Coffee is a craft. Let’s practise it.",
+      "body": "Three small-group courses in Cairo, taught on the same equipment we use every day. No experience needed for the first one."
+    },
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "pro": "Professional"
+    },
+    "duration": "{{hours}} hours",
+    "seats": "{{count}} seats",
+    "next": "Next session · {{date}}",
+    "price": "{{price}} per person",
+    "book": "Reserve a seat",
+    "form": {
+      "course": "Course",
+      "name": "Your name",
+      "email": "Email"
+    },
+    "success": {
+      "title": "Reservation received",
+      "body": "Reference {{reference}}. We’ll email you to confirm your seat and the session time.",
+      "again": "Reserve another seat"
+    },
+    "booked": "Reservation request sent",
+    "empty": {
+      "title": "The next calendar is being prepared",
+      "body": "Leave us your email on the contact page and we will announce dates first."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "Our Story | ROR Specialty Coffee Cairo",
+      "description": "ROR is a Cairo specialty coffee roaster founded on weekly roasts, transparent origins and a simple idea: fresh coffee belongs on every Egyptian table."
+    },
+    "hero": {
+      "eyebrow": "Our story",
+      "title": "We started with one roaster and a stubborn idea.",
+      "body": "That coffee in Egypt could be as fresh, traceable and delicious as anywhere else — without the imported markup."
+    },
+    "storyTitle": "From a Zamalek kitchen to your cup",
+    "story": {
+      "one": "ROR began in 2021 with a 3 kg sample roaster, a notebook of origins and a group chat of friends who wanted better coffee. We sold the first bags to neighbours and kept the roast date on every label.",
+      "two": "Today we roast weekly in Cairo, cup every lot before it ships and publish the SCA score and process for each coffee. We still buy small lots and still write the roast date by hand.",
+      "three": "Our promise is simple: single origins, honest notes, a roast you can taste and a team you can call. If a bag is not right, we will make it right."
+    },
+    "valuesTitle": "What we refuse to compromise",
+    "values": {
+      "fresh": {
+        "title": "Freshness first",
+        "body": "We roast to order every Sunday. Nothing sits in a warehouse waiting for a campaign."
+      },
+      "origin": {
+        "title": "Named origins",
+        "body": "Every lot lists the farm, process and score. No anonymous “house blend” storytelling."
+      },
+      "people": {
+        "title": "People over volume",
+        "body": "Small teams, fair prices and long relationships with the importers we trust."
+      }
+    },
+    "cta": "Come taste the difference"
+  },
+  "faq": {
+    "seo": {
+      "title": "Coffee FAQ — Shipping, Grind & Storage | ROR",
+      "description": "Answers about ROR shipping times, cash on delivery, grind choices, roast dates, subscriptions and wholesale orders in Egypt."
+    },
+    "hero": {
+      "eyebrow": "Good questions",
+      "title": "Everything you wanted to ask about your bag.",
+      "body": "Shipping, grind, storage and wholesale — the short answers. Still stuck? Call or message us."
+    },
+    "q1": "When do you roast and ship?",
+    "a1": "We roast every Sunday and dispatch on Monday and Tuesday. Orders placed before Saturday 6pm join that week’s roast.",
+    "q2": "How long does delivery take?",
+    "a2": "Cairo and Giza arrive in 1–2 working days; the rest of Egypt in 2–5 working days. You will get a call before the courier arrives.",
+    "q3": "Can I pay cash on delivery?",
+    "a3": "Yes. Cash on delivery is available in every governorate. The courier collects the exact order total with no hidden fees.",
+    "q4": "Which grind should I choose?",
+    "a4": "Whole bean keeps the longest. Choose espresso for a pressurised machine, filter for V60/Chemex, and moka/Turkish for a stovetop or cezve.",
+    "q5": "How should I store my coffee?",
+    "a5": "Keep the bag sealed, away from light and heat, and use it within four to six weeks of the roast date. The one-way valve does the rest.",
+    "q6": "Do you offer subscriptions or wholesale?",
+    "a6": "No subscription commitment today — boxes are one-off. For cafés and offices, request a B2B quote and we will build a weekly schedule.",
+    "stillTitle": "Still have a question?",
+    "stillBody": "Our team answers on WhatsApp during working hours, or by email within one day.",
+    "contact": "Talk to us"
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact ROR — Coffee in Cairo | Phone, WhatsApp & Email",
+      "description": "Talk to the ROR team in Zamalek, Cairo. Call, WhatsApp or email us about orders, wholesale, courses and delivery across Egypt."
+    },
+    "hero": {
+      "eyebrow": "Talk to us",
+      "title": "A real person, on the other side of the cup.",
+      "body": "Questions about an order, a café account or a course? Send a note and we will reply within one working day."
+    },
+    "channels": {
+      "title": "Reach us directly",
+      "phone": "Call the roastery",
+      "whatsapp": "WhatsApp us",
+      "email": "Email the team",
+      "visit": "Visit the roastery",
+      "hours": "Opening hours"
+    },
+    "form": {
+      "title": "Send a message",
+      "name": "Your name",
+      "email": "Email",
+      "phone": "Mobile (optional)",
+      "topic": "Topic",
+      "topics": {
+        "order": "An order",
+        "wholesale": "Wholesale / B2B",
+        "courses": "Courses",
+        "other": "Something else"
+      },
+      "message": "Message",
+      "submit": "Send message",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "required": "Please add your name, a valid email and a message.",
+      "failed": "The message could not be sent. Please try again or call us."
+    },
+    "success": {
+      "title": "Message sent",
+      "body": "Reference {{reference}}. We will reply to your email within one working day.",
+      "again": "Send another message"
+    }
+  },
+  "policy": {
+    "shipping": {
+      "seoTitle": "Shipping & Delivery | ROR",
+      "seoDescription": "ROR delivery times, fees and cash-on-delivery coverage across Egypt.",
+      "eyebrow": "Support",
+      "title": "Shipping & delivery",
+      "body": "Roasted Sunday, dispatched within 48 hours, delivered across Egypt.",
+      "sections": {
+        "timing": {
+          "title": "Roast and dispatch",
+          "body": "Orders placed before Saturday 6pm are roasted that Sunday and leave the roastery on Monday or Tuesday."
+        },
+        "rates": {
+          "title": "Delivery fees",
+          "body": "Flat EGP 60 courier fee. Orders over EGP 1,500 ship free after discounts."
+        },
+        "coverage": {
+          "title": "Where we deliver",
+          "body": "Every governorate in Egypt. Cairo and Giza usually arrive in 1–2 working days; other areas in 2–5."
+        },
+        "cod": {
+          "title": "Cash on delivery",
+          "body": "Pay the courier in cash when the coffee arrives. No card details are collected online."
+        }
+      }
+    },
+    "returns": {
+      "seoTitle": "Returns & Exchanges | ROR",
+      "seoDescription": "What to do if your ROR coffee arrives damaged, wrong or not to your taste.",
+      "eyebrow": "Support",
+      "title": "Returns & exchanges",
+      "body": "Coffee is food, but a wrong or damaged bag is on us.",
+      "sections": {
+        "damaged": {
+          "title": "Damaged or wrong order",
+          "body": "Message us within 48 hours with a photo of the bag and your order number. We will replace it or refund you."
+        },
+        "taste": {
+          "title": "Not your cup?",
+          "body": "Tell us what you brewed and how. If we cannot help you dial it in, we will find a coffee that fits your taste."
+        },
+        "opened": {
+          "title": "Opened bags",
+          "body": "For hygiene reasons we cannot resell opened coffee, but we still want to hear from you and make it right."
+        }
+      }
+    },
+    "privacy": {
+      "seoTitle": "Privacy Policy | ROR",
+      "seoDescription": "How ROR collects, uses and protects the details you share when ordering coffee or contacting the roastery.",
+      "eyebrow": "Legal",
+      "title": "Privacy, in plain language.",
+      "body": "We collect the minimum needed to roast, deliver and support your order.",
+      "sections": {
+        "data": {
+          "title": "What we collect",
+          "body": "Name, phone, delivery address, optional email and order contents. We never store card numbers because we only accept cash on delivery."
+        },
+        "use": {
+          "title": "How we use it",
+          "body": "To confirm the order, arrange delivery, answer support messages and, only with consent, send occasional roast announcements."
+        },
+        "sharing": {
+          "title": "Who sees it",
+          "body": "Our courier partner sees the name, phone and address needed for delivery. We do not sell or rent customer data."
+        },
+        "rights": {
+          "title": "Your choices",
+          "body": "Email hello@ror.coffee to access, correct or delete your details. Cookie preference only remembers your language."
+        }
+      }
+    }
+  }
+}

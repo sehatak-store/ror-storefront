@@ -1,0 +1,76 @@
+<ror-page-hero
+  [eyebrow]="'boxes.hero.eyebrow' | transloco"
+  [title]="'boxes.hero.title' | transloco"
+  [body]="'boxes.hero.body' | transloco"
+>
+  <a class="btn btn--primary" [routerLink]="buildLink()">
+    {{ 'core.actions.buildBox' | transloco }}
+    <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+  </a>
+</ror-page-hero>
+
+<section class="boxes section">
+  <div class="container">
+    @if (facade.loading()) {
+      <div class="boxes__grid" aria-busy="true">
+        @for (item of [1, 2, 3, 4]; track item) {
+          <div class="boxes__skeleton surface" aria-hidden="true"></div>
+        }
+      </div>
+    } @else if (facade.error()) {
+      <div class="boxes__state surface">
+        <h2>{{ 'boxes.empty.title' | transloco }}</h2>
+        <p>{{ 'boxes.empty.body' | transloco }}</p>
+        <a class="btn btn--outline" [routerLink]="shopLink()">{{
+          'core.actions.shopBeans' | transloco
+        }}</a>
+      </div>
+    } @else {
+      <div class="boxes__grid">
+        @for (box of facade.items(); track box.id) {
+          <article class="box">
+            <div class="box__media">
+              <img [ngSrc]="box.image" width="640" height="440" [alt]="box.name" loading="lazy" />
+              @if (box.badge) {
+                <span class="box__badge">{{ 'boxes.badge.' + box.badge | transloco }}</span>
+              }
+              <span class="box__price">{{ money(box.priceEgp) }}</span>
+            </div>
+
+            <div class="box__body">
+              <h2 class="box__name">{{ box.name }}</h2>
+              <p class="box__description">{{ box.description }}</p>
+
+              <p class="box__items-label">
+                {{ 'boxes.card.items' | transloco: { count: box.itemSlugs.length } }}
+              </p>
+              <ul class="box__items">
+                @for (slug of box.itemSlugs; track slug) {
+                  <li>
+                    <ror-icon name="bean" [size]="13" />
+                    {{ facade.nameOf(slug) }}
+                  </li>
+                }
+              </ul>
+
+              <div class="box__foot">
+                @if (box.compareAtEgp) {
+                  <span class="box__save">
+                    {{ 'boxes.card.save' | transloco: { amount: save(box) } }}
+                  </span>
+                }
+                <button class="btn btn--outline btn--sm" type="button" (click)="facade.add(box)">
+                  <ror-icon name="plus" [size]="15" />
+                  {{
+                    (facade.addedId() === box.id ? 'boxes.card.added' : 'boxes.card.cta')
+                      | transloco
+                  }}
+                </button>
+              </div>
+            </div>
+          </article>
+        }
+      </div>
+    }
+  </div>
+</section>

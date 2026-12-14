@@ -1,0 +1,108 @@
+<ror-page-hero
+  [eyebrow]="'content.courses.hero.eyebrow' | transloco"
+  [title]="'content.courses.hero.title' | transloco"
+  [body]="'content.courses.hero.body' | transloco"
+/>
+
+<section class="courses section">
+  <div class="container">
+    @if (facade.loading()) {
+      <div class="courses__grid" aria-busy="true">
+        @for (item of [1, 2, 3]; track item) {
+          <div class="courses__skeleton surface" aria-hidden="true"></div>
+        }
+      </div>
+    } @else if (facade.error() || facade.courses().length === 0) {
+      <div class="courses__empty surface">
+        <h2>{{ 'content.courses.empty.title' | transloco }}</h2>
+        <p>{{ 'content.courses.empty.body' | transloco }}</p>
+      </div>
+    } @else {
+      <div class="courses__grid">
+        @for (course of facade.courses(); track course.id) {
+          <article class="course">
+            <div class="course__top">
+              <span class="course__level">{{
+                'content.courses.levels.' + course.level | transloco
+              }}</span>
+              <span class="course__price">{{ money(course.priceEgp) }}</span>
+            </div>
+            <h2 class="course__title">{{ course.title }}</h2>
+            <p class="course__summary">{{ course.summary }}</p>
+
+            <dl class="course__meta">
+              <div>
+                <dt><ror-icon name="clock" [size]="14" /></dt>
+                <dd>
+                  {{ 'content.courses.duration' | transloco: { hours: course.durationHours } }}
+                </dd>
+              </div>
+              <div>
+                <dt><ror-icon name="user" [size]="14" /></dt>
+                <dd>{{ 'content.courses.seats' | transloco: { count: course.seats } }}</dd>
+              </div>
+              <div>
+                <dt><ror-icon name="star" [size]="14" /></dt>
+                <dd>{{ 'content.courses.next' | transloco: { date: date(course.nextDate) } }}</dd>
+              </div>
+            </dl>
+
+            <button class="btn btn--outline btn--sm" type="button" (click)="choose(course)">
+              {{ 'content.courses.book' | transloco }}
+            </button>
+          </article>
+        }
+      </div>
+    }
+
+    <div id="booking" class="booking surface" #booking>
+      @if (inquiry.reference(); as reference) {
+        <span class="booking__icon"><ror-icon name="check" [size]="26" /></span>
+        <h2>{{ 'content.courses.success.title' | transloco }}</h2>
+        <p>{{ 'content.courses.success.body' | transloco: { reference } }}</p>
+        <button class="btn btn--outline" type="button" (click)="inquiry.reset()">
+          {{ 'content.courses.success.again' | transloco }}
+        </button>
+      } @else {
+        <h2>{{ 'content.courses.book' | transloco }}</h2>
+        <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <div class="booking__grid">
+            <label class="field" for="course-select">
+              <span>{{ 'content.courses.form.course' | transloco }}</span>
+              <p-select
+                inputId="course-select"
+                styleClass="field__select"
+                [options]="courseOptions()"
+                optionLabel="label"
+                optionValue="value"
+                formControlName="course"
+                [ariaLabel]="'content.courses.book' | transloco"
+              />
+            </label>
+            <label class="field">
+              <span>{{ 'content.courses.form.name' | transloco }}</span>
+              <input type="text" formControlName="name" autocomplete="name" />
+            </label>
+            <label class="field">
+              <span>{{ 'content.courses.form.email' | transloco }}</span>
+              <input type="email" formControlName="email" autocomplete="email" dir="ltr" />
+            </label>
+          </div>
+
+          @if (form.touched && form.invalid) {
+            <p class="booking__error">{{ 'content.b2b.errors.required' | transloco }}</p>
+          }
+          @if (inquiry.error()) {
+            <p class="booking__error" role="alert">{{ 'content.b2b.errors.failed' | transloco }}</p>
+          }
+
+          <button class="btn btn--primary" type="submit" [disabled]="inquiry.sending()">
+            {{
+              (inquiry.sending() ? 'content.b2b.form.sending' : 'content.courses.book') | transloco
+            }}
+          </button>
+        </form>
+      }
+    </div>
+  </div>
+</section>

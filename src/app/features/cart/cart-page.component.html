@@ -1,0 +1,148 @@
+<ror-page-hero
+  [eyebrow]="'layout.nav.cart' | transloco"
+  [title]="'cart.title' | transloco"
+  [body]="'cart.lede' | transloco"
+/>
+
+<section class="cart section">
+  <div class="container">
+    @if (cart.lines().length === 0) {
+      <div class="cart__empty surface">
+        <h2>{{ 'cart.empty.title' | transloco }}</h2>
+        <p>{{ 'cart.empty.body' | transloco }}</p>
+        <div class="cart__empty-actions">
+          <a class="btn btn--primary" [routerLink]="shopLink()">
+            {{ 'cart.empty.cta' | transloco }}
+            <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+          </a>
+          <a class="btn btn--outline" [routerLink]="boxLink()">{{
+            'cart.empty.boxCta' | transloco
+          }}</a>
+        </div>
+      </div>
+    } @else {
+      <div class="cart__layout">
+        <div class="cart__lines">
+          @for (line of cart.lines(); track line.id) {
+            <article class="line">
+              <a class="line__media" [routerLink]="lineLink(line)">
+                <img
+                  [ngSrc]="line.image"
+                  width="160"
+                  height="160"
+                  [alt]="line.name"
+                  loading="lazy"
+                />
+              </a>
+
+              <div class="line__body">
+                <h2 class="line__name">{{ line.name }}</h2>
+                <p class="line__meta">
+                  @if (line.size) {
+                    {{ 'cart.line.size' | transloco }}: {{ line.size }}
+                  }
+                  @if (line.size && line.grind) {
+                    ·
+                  }
+                  @if (line.grind) {
+                    {{ 'cart.line.grind' | transloco }}: {{ grindLabel(line) }}
+                  }
+                </p>
+                <p class="line__each">
+                  {{ 'cart.line.each' | transloco: { price: money(line.unitPriceEgp) } }}
+                </p>
+
+                <div class="line__qty">
+                  <button
+                    type="button"
+                    [attr.aria-label]="'cart.line.qty' | transloco"
+                    (click)="cart.setQty(line.id, line.qty - 1)"
+                  >
+                    <ror-icon name="minus" [size]="14" />
+                  </button>
+                  <span aria-live="polite">{{ line.qty }}</span>
+                  <button
+                    type="button"
+                    [attr.aria-label]="'cart.line.qty' | transloco"
+                    (click)="cart.setQty(line.id, line.qty + 1)"
+                  >
+                    <ror-icon name="plus" [size]="14" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="line__end">
+                <span class="line__total">{{ money(line.unitPriceEgp * line.qty) }}</span>
+                <button
+                  class="line__remove"
+                  type="button"
+                  [attr.aria-label]="'cart.line.remove' | transloco: { name: line.name }"
+                  (click)="cart.remove(line.id)"
+                >
+                  <ror-icon name="trash" [size]="16" />
+                </button>
+              </div>
+            </article>
+          }
+
+          <a class="cart__continue" [routerLink]="shopLink()">
+            <ror-icon class="icon-arrow" name="arrow" [size]="15" />
+            {{ 'cart.continue' | transloco }}
+          </a>
+        </div>
+
+        <aside class="cart__summary surface">
+          <h2>{{ 'cart.summary.title' | transloco }}</h2>
+
+          <dl>
+            <div>
+              <dt>{{ 'cart.summary.subtotal' | transloco }}</dt>
+              <dd>{{ money(cart.subtotalEgp()) }}</dd>
+            </div>
+            @if (cart.discountEgp() > 0) {
+              <div class="is-discount">
+                <dt>{{ 'cart.summary.discount' | transloco }}</dt>
+                <dd>− {{ money(cart.discountEgp()) }}</dd>
+              </div>
+            }
+            <div>
+              <dt>{{ 'cart.summary.shipping' | transloco }}</dt>
+              <dd>
+                @if (cart.shippingEgp() === 0) {
+                  {{ 'cart.summary.free' | transloco }}
+                } @else {
+                  {{ money(cart.shippingEgp()) }}
+                }
+              </dd>
+            </div>
+            <div class="is-total">
+              <dt>{{ 'cart.summary.total' | transloco }}</dt>
+              <dd>{{ money(cart.totalEgp()) }}</dd>
+            </div>
+          </dl>
+
+          @if (cart.freeShippingGapEgp() > 0) {
+            <p class="cart__gap">
+              {{ 'cart.summary.freeGap' | transloco: { amount: money(cart.freeShippingGapEgp()) } }}
+            </p>
+          } @else {
+            <p class="cart__gap cart__gap--done">
+              <ror-icon name="check" [size]="15" />
+              {{ 'cart.summary.freeReached' | transloco }}
+            </p>
+          }
+
+          <a class="btn btn--primary cart__checkout" [routerLink]="checkoutLink()">
+            {{ 'cart.checkout' | transloco }}
+            <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+          </a>
+
+          <p class="cart__note">
+            <ror-icon name="lock" [size]="14" />
+            {{ 'cart.summary.shippingNote' | transloco }}
+          </p>
+        </aside>
+      </div>
+    }
+  </div>
+</section>

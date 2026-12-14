@@ -1,0 +1,39 @@
+{
+  "seo": {
+    "title": "ROR | Café de spécialité torréfié chaque semaine en Égypte — Livraison nationale",
+    "description": "Des grains mono-origine torréfiés chaque semaine au Caire, notés SCA 83+, en formats ¼, ½ et 1 kg avec la mouture de votre choix. Livraison partout en Égypte en 2 à 5 jours."
+  },
+  "hero": {
+    "eyebrow": "Torréfié chaque semaine au Caire",
+    "title": "Café de spécialité. Une seule origine. Jusqu’à votre tasse.",
+    "lede": "Des grains mono-origine, torréfiés chaque semaine au Caire et notés SCA 83+. Choisissez le format et la mouture, livrés frais en 2 à 5 jours.",
+    "primaryCta": "Découvrir les cafés",
+    "secondaryCta": "Composer votre box",
+    "imageAlt": "Une tasse de café de spécialité sur une table sombre",
+    "cupLabel": "Espresso",
+    "cupNote": "25 secondes",
+    "card": {
+      "badge": "Meilleure vente",
+      "cta": "Découvrir"
+    },
+    "trust": {
+      "shipping": "Livraison nationale en 2 à 5 jours",
+      "roast": "Torréfaction fraîche chaque semaine",
+      "score": "Note SCA 83+"
+    },
+    "scroll": "Explorer"
+  },
+  "ticker": {
+    "aria": "Annonces ROR",
+    "pause": "Mettre le bandeau en pause",
+    "play": "Lire le bandeau"
+  },
+  "box": {
+    "eyebrow": "Composer sa box",
+    "title": "Quatre cafés. Une box. À votre goût.",
+    "body": "Choisissez quatre cafés, le format et la mouture : nous torréfions et expédions l’ensemble.",
+    "cta": "Commencer la box",
+    "chip": "Mouture au choix",
+    "imageAlt": "Grains de café torréfiés sur fond sombre"
+  }
+}

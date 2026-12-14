@@ -1,0 +1,60 @@
+{
+  "announcement": {
+    "aria": "Store announcement"
+  },
+  "header": {
+    "home": "ROR — Home",
+    "menuTitle": "Menu",
+    "menuSubtitle": "Coffee, boxes and courses.",
+    "openMenu": "Open menu"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "boxes": "Boxes",
+    "buildBox": "Build your box",
+    "b2b": "Business",
+    "courses": "Courses",
+    "about": "Our story",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "account": "Account",
+    "cart": "Cart",
+    "checkout": "Checkout"
+  },
+  "footer": {
+    "shopTitle": "Shop",
+    "companyTitle": "ROR",
+    "supportTitle": "Support",
+    "contactTitle": "Talk to us",
+    "shipping": "Shipping & delivery",
+    "returns": "Returns & exchanges",
+    "privacy": "Privacy",
+    "payment": "Cash on delivery available in every governorate.",
+    "copyright": "© {{year}} ROR — All rights reserved.",
+    "socialAria": "ROR on {{network}}",
+    "whatsapp": "WhatsApp",
+    "callUs": "Call us",
+    "emailUs": "Email us",
+    "madeIn": "Made in Cairo with single-origin coffee."
+  },
+  "bottomNav": {
+    "aria": "Quick navigation"
+  },
+  "placeholder": {
+    "eyebrow": "Coming soon",
+    "title": "{{page}} is being prepared",
+    "body": "We are building this page right now. Meanwhile, browse the beans or talk to us directly.",
+    "back": "Back home",
+    "seoTitle": "{{page}} — Coming soon | ROR",
+    "seoDescription": "The {{page}} page on ROR is being prepared. Browse the shop or contact us."
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page is not here",
+    "body": "The link may be old, or the page moved. Let’s get you back to the cup.",
+    "cta": "Back home",
+    "seoTitle": "Page not found | ROR",
+    "seoDescription": "The requested page could not be found on ROR."
+  }
+}

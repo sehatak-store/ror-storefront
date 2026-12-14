@@ -1,0 +1,11 @@
+.app-main {
+  display: block;
+  min-block-size: 40vh;
+  outline: none;
+}
+
+@media (max-width: 899px) {
+  .app-main {
+    padding-block-end: calc(var(--bottom-nav-h) + 0.5rem);
+  }
+}

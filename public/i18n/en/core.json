@@ -1,0 +1,31 @@
+{
+  "actions": {
+    "shopBeans": "Shop beans",
+    "buildBox": "Build your box",
+    "viewAll": "View all",
+    "backHome": "Back home",
+    "openCart": "Open cart",
+    "close": "Close",
+    "discover": "Discover"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "mainNav": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "pauseTicker": "Pause announcements",
+    "playTicker": "Play announcements",
+    "cartCount": "Cart, {{count}} items",
+    "language": "Change language"
+  },
+  "language": {
+    "label": "Language",
+    "ar": "العربية",
+    "en": "English",
+    "fr": "Français"
+  },
+  "units": {
+    "from": "From",
+    "egp": "EGP"
+  }
+}

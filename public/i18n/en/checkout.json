@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "Checkout | ROR Specialty Coffee",
+    "description": "Complete your ROR coffee order with cash on delivery anywhere in Egypt. Roasted Sunday, dispatched within 48 hours."
+  },
+  "title": "Checkout",
+  "lede": "Cash on delivery, anywhere in Egypt. No account needed.",
+  "form": {
+    "title": "Delivery details",
+    "name": "Full name",
+    "phone": "Mobile number",
+    "email": "Email (optional)",
+    "governorate": "Governorate",
+    "address": "Street address",
+    "notes": "Order notes (optional)",
+    "notesPlaceholder": "Floor, landmark, preferred delivery time…"
+  },
+  "errors": {
+    "name": "Please enter your full name.",
+    "phone": "Enter an Egyptian mobile number, for example 01012345678.",
+    "email": "Enter a valid email address or leave it empty.",
+    "governorate": "Choose your governorate.",
+    "address": "Add a street address with a landmark.",
+    "emptyCart": "Add at least one bag before checking out."
+  },
+  "payment": {
+    "title": "Payment",
+    "cod": "Cash on delivery",
+    "codHint": "Pay the courier when your coffee arrives. No card details needed.",
+    "secure": "Your details are only used to deliver this order."
+  },
+  "summary": {
+    "title": "Your order",
+    "subtotal": "Subtotal",
+    "discount": "Bundle saving",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total"
+  },
+  "place": "Place order · {{total}}",
+  "placing": "Placing your order…",
+  "error": "We could not place the order. Check your details and try again.",
+  "governorates": {
+    "cairo": "Cairo",
+    "giza": "Giza",
+    "alexandria": "Alexandria",
+    "delta": "Delta",
+    "upperEgypt": "Upper Egypt",
+    "canal": "Canal cities",
+    "redSea": "Red Sea",
+    "sinai": "Sinai"
+  },
+  "success": {
+    "eyebrow": "Order confirmed",
+    "title": "The roast is on us.",
+    "body": "Order {{number}} is confirmed. We will call you on the number you provided before dispatch.",
+    "cta": "Back to the shop",
+    "summary": "A confirmation was sent to your email if you provided one."
+  }
+}

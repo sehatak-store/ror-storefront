@@ -1,0 +1,52 @@
+/* ROR design tokens — the single visual contract for every component. */
+:root {
+  color-scheme: dark;
+
+  --bg: #050b16;
+  --bg-deep: #030710;
+  --card: #0a1830;
+  --mid: #0b1d3a;
+  --paper: #f4f1ea;
+
+  --coral: #ff6b4a;
+  --coral-hover: #ff8266;
+  --coral-press: #e85a3a;
+  --coral-soft: rgba(255, 107, 74, 0.12);
+  --coral-line: rgba(255, 107, 74, 0.4);
+  --on-coral: #050b16;
+
+  --el: #2f6bff;
+  --mist: #8fa3c0;
+  --mist-strong: #bac8dc;
+  --line: rgba(143, 163, 192, 0.32);
+  --line-soft: rgba(143, 163, 192, 0.14);
+
+  --radius-card: 24px;
+  --radius-lg: 32px;
+  --radius-pill: 999px;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 0.22s;
+  --dur: 0.45s;
+  --dur-slow: 0.9s;
+
+  --font-latin: 'Poppins', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-arabic);
+  --font-display: var(--font-arabic);
+
+  --container: 1220px;
+  --gutter: clamp(1.1rem, 4vw, 2.5rem);
+  --header-h: 76px;
+  --bottom-nav-h: 68px;
+
+  --z-header: 50;
+  --z-bottom-nav: 45;
+  --z-skip: 100;
+}
+
+html[lang='en'],
+html[lang='fr'] {
+  --font-body: var(--font-latin);
+  --font-display: var(--font-latin);
+}

@@ -1,0 +1,196 @@
+<ror-page-hero
+  [eyebrow]="'layout.nav.checkout' | transloco"
+  [title]="'checkout.title' | transloco"
+  [body]="'checkout.lede' | transloco"
+/>
+
+<section class="checkout section">
+  <div class="container">
+    @if (facade.order(); as order) {
+      <div class="checkout__success surface">
+        <span class="checkout__success-icon" aria-hidden="true">
+          <ror-icon name="check" [size]="30" />
+        </span>
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          {{ 'checkout.success.eyebrow' | transloco }}
+        </p>
+        <h2>{{ 'checkout.success.title' | transloco }}</h2>
+        <p>{{ 'checkout.success.body' | transloco: { number: order.number } }}</p>
+        <p class="checkout__success-note">{{ 'checkout.success.summary' | transloco }}</p>
+        <a class="btn btn--primary" [routerLink]="shopLink()">
+          {{ 'checkout.success.cta' | transloco }}
+          <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+        </a>
+      </div>
+    } @else if (cart.lines().length === 0) {
+      <div class="checkout__empty surface">
+        <h2>{{ 'checkout.errors.emptyCart' | transloco }}</h2>
+        <p>{{ 'checkout.lede' | transloco }}</p>
+        <a class="btn btn--primary" [routerLink]="shopLink()">
+          {{ 'core.actions.shopBeans' | transloco }}
+        </a>
+      </div>
+    } @else {
+      <form class="checkout__layout" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <div class="checkout__main">
+          <section class="checkout__panel surface">
+            <h2>{{ 'checkout.form.title' | transloco }}</h2>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>{{ 'checkout.form.name' | transloco }}</span>
+                <input
+                  type="text"
+                  formControlName="name"
+                  autocomplete="name"
+                  [attr.aria-invalid]="form.controls.name.touched && form.controls.name.invalid"
+                />
+                @if (form.controls.name.touched && form.controls.name.invalid) {
+                  <small class="field__error">{{ 'checkout.errors.name' | transloco }}</small>
+                }
+              </label>
+
+              <label class="field">
+                <span>{{ 'checkout.form.phone' | transloco }}</span>
+                <input
+                  type="tel"
+                  formControlName="phone"
+                  inputmode="tel"
+                  dir="ltr"
+                  autocomplete="tel"
+                  placeholder="01012345678"
+                  [attr.aria-invalid]="form.controls.phone.touched && form.controls.phone.invalid"
+                />
+                @if (form.controls.phone.touched && form.controls.phone.invalid) {
+                  <small class="field__error">{{ 'checkout.errors.phone' | transloco }}</small>
+                }
+              </label>
+
+              <label class="field">
+                <span>{{ 'checkout.form.email' | transloco }}</span>
+                <input type="email" formControlName="email" autocomplete="email" dir="ltr" />
+                @if (form.controls.email.touched && form.controls.email.invalid) {
+                  <small class="field__error">{{ 'checkout.errors.email' | transloco }}</small>
+                }
+              </label>
+
+              <label class="field" for="governorate">
+                <span>{{ 'checkout.form.governorate' | transloco }}</span>
+                <p-select
+                  inputId="governorate"
+                  styleClass="field__select"
+                  [options]="governorates()"
+                  optionLabel="label"
+                  optionValue="value"
+                  formControlName="governorate"
+                  [ariaLabel]="'checkout.form.governorate' | transloco"
+                />
+                @if (form.controls.governorate.touched && form.controls.governorate.invalid) {
+                  <small class="field__error">{{
+                    'checkout.errors.governorate' | transloco
+                  }}</small>
+                }
+              </label>
+            </div>
+
+            <label class="field">
+              <span>{{ 'checkout.form.address' | transloco }}</span>
+              <input
+                type="text"
+                formControlName="address"
+                autocomplete="street-address"
+                [attr.aria-invalid]="form.controls.address.touched && form.controls.address.invalid"
+              />
+              @if (form.controls.address.touched && form.controls.address.invalid) {
+                <small class="field__error">{{ 'checkout.errors.address' | transloco }}</small>
+              }
+            </label>
+
+            <label class="field">
+              <span>{{ 'checkout.form.notes' | transloco }}</span>
+              <textarea
+                formControlName="notes"
+                rows="3"
+                [placeholder]="'checkout.form.notesPlaceholder' | transloco"
+              ></textarea>
+            </label>
+          </section>
+
+          <section class="checkout__panel surface">
+            <h2>{{ 'checkout.payment.title' | transloco }}</h2>
+            <div class="payment">
+              <span class="payment__icon" aria-hidden="true">
+                <ror-icon name="truck" [size]="20" />
+              </span>
+              <div>
+                <strong>{{ 'checkout.payment.cod' | transloco }}</strong>
+                <p>{{ 'checkout.payment.codHint' | transloco }}</p>
+              </div>
+              <ror-icon name="check" [size]="18" />
+            </div>
+            <p class="checkout__secure">
+              <ror-icon name="lock" [size]="14" />
+              {{ 'checkout.payment.secure' | transloco }}
+            </p>
+          </section>
+        </div>
+
+        <aside class="checkout__summary surface">
+          <h2>{{ 'checkout.summary.title' | transloco }}</h2>
+
+          <ul class="checkout__items">
+            @for (line of cart.lines(); track line.id) {
+              <li>
+                <span>{{ line.name }} × {{ line.qty }}</span>
+                <span>{{ money(line.unitPriceEgp * line.qty) }}</span>
+              </li>
+            }
+          </ul>
+
+          <dl class="checkout__totals">
+            <div>
+              <dt>{{ 'checkout.summary.subtotal' | transloco }}</dt>
+              <dd>{{ money(cart.subtotalEgp()) }}</dd>
+            </div>
+            @if (cart.discountEgp() > 0) {
+              <div class="is-discount">
+                <dt>{{ 'checkout.summary.discount' | transloco }}</dt>
+                <dd>− {{ money(cart.discountEgp()) }}</dd>
+              </div>
+            }
+            <div>
+              <dt>{{ 'checkout.summary.shipping' | transloco }}</dt>
+              <dd>
+                @if (cart.shippingEgp() === 0) {
+                  {{ 'checkout.summary.free' | transloco }}
+                } @else {
+                  {{ money(cart.shippingEgp()) }}
+                }
+              </dd>
+            </div>
+            <div class="is-total">
+              <dt>{{ 'checkout.summary.total' | transloco }}</dt>
+              <dd>{{ money(cart.totalEgp()) }}</dd>
+            </div>
+          </dl>
+
+          @if (facade.error()) {
+            <p class="checkout__error" role="alert">{{ 'checkout.error' | transloco }}</p>
+          }
+
+          <button
+            class="btn btn--primary checkout__place"
+            type="submit"
+            [disabled]="facade.placing()"
+          >
+            {{
+              (facade.placing() ? 'checkout.placing' : 'checkout.place')
+                | transloco: { total: money(cart.totalEgp()) }
+            }}
+          </button>
+        </aside>
+      </form>
+    }
+  </div>
+</section>

@@ -1,0 +1,8 @@
+dist
+.angular
+node_modules
+coverage
+package-lock.json
+src/environments/prime-license.generated.ts
+public/fonts
+public/assets

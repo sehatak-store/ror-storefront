@@ -1,0 +1,120 @@
+/* Floating product card and the scroll cue anchored to the hero visual. */
+
+.hero__card {
+  position: absolute;
+  z-index: 3;
+  inset-block-end: 4%;
+  inset-inline-start: -6%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  inline-size: min(19rem, 88%);
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: rgba(8, 20, 40, 0.88);
+  box-shadow: 0 26px 50px -28px rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition:
+    transform var(--dur) var(--ease),
+    border-color var(--dur-fast) ease;
+}
+
+.hero__card:hover {
+  transform: translateY(-4px);
+  border-color: var(--coral-line);
+}
+
+.hero__card-img {
+  flex: none;
+  inline-size: 4.1rem;
+  block-size: 4.1rem;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.hero__card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  min-inline-size: 0;
+}
+
+.hero__card-badge {
+  align-self: flex-start;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: var(--coral-soft);
+  color: var(--coral);
+  font-size: 0.63rem;
+  font-weight: 500;
+}
+
+.hero__card-name {
+  color: var(--paper);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.hero__card-notes {
+  overflow: hidden;
+  color: var(--mist);
+  font-size: 0.72rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero__card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-block-start: 0.3rem;
+}
+
+.hero__card-price {
+  color: var(--paper);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.hero__card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--coral);
+  font-size: 0.72rem;
+}
+
+.hero__scroll {
+  position: absolute;
+  inset-block-end: 1.25rem;
+  inset-inline-start: 50%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  translate: -50% 0;
+  color: var(--mist);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+.hero__scroll-line {
+  display: block;
+  inline-size: 1px;
+  block-size: 2.4rem;
+  background: linear-gradient(to bottom, var(--coral), transparent);
+}
+
+@media (max-width: 980px) {
+  .hero__card {
+    inset-inline-start: 0;
+    inset-block-end: -1.5rem;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+}

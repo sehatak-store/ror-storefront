@@ -1,0 +1,163 @@
+<ror-page-hero
+  [eyebrow]="'buildBox.hero.eyebrow' | transloco"
+  [title]="'buildBox.hero.title' | transloco"
+  [body]="'buildBox.hero.body' | transloco"
+/>
+
+<section class="builder section">
+  <div class="container builder__layout">
+    <div class="builder__main">
+      <div class="builder__step">
+        <h2>{{ 'buildBox.steps.beans' | transloco }}</h2>
+        <span class="builder__count">
+          {{ 'buildBox.selected' | transloco: { count: facade.count() } }}
+        </span>
+      </div>
+
+      @if (facade.loading()) {
+        <div class="builder__grid" aria-busy="true">
+          @for (item of [1, 2, 3, 4, 5, 6, 7, 8]; track item) {
+            <div class="builder__skeleton surface" aria-hidden="true"></div>
+          }
+        </div>
+      } @else {
+        <div class="builder__grid">
+          @for (product of facade.products(); track product.id) {
+            <button
+              type="button"
+              class="picker"
+              [class.is-selected]="isSelected(product)"
+              [attr.aria-pressed]="isSelected(product)"
+              (click)="facade.toggle(product)"
+            >
+              <img
+                [ngSrc]="product.image"
+                width="120"
+                height="120"
+                [alt]="product.name"
+                loading="lazy"
+              />
+              <span class="picker__body">
+                <span class="picker__name">{{ product.name }}</span>
+                <span class="picker__notes">{{ product.notes }}</span>
+                <span class="picker__price">{{ money(facade.priceOf(product)) }}</span>
+              </span>
+              <span class="picker__check" aria-hidden="true">
+                @if (isSelected(product)) {
+                  <ror-icon name="check" [size]="15" />
+                }
+              </span>
+            </button>
+          }
+        </div>
+      }
+
+      <div class="builder__controls">
+        <div class="builder__control">
+          <span class="builder__label">{{ 'buildBox.steps.size' | transloco }}</span>
+          <div
+            class="builder__sizes"
+            role="group"
+            [attr.aria-label]="'buildBox.sizeLabel' | transloco"
+          >
+            @for (size of sizes; track size) {
+              <button
+                type="button"
+                class="builder__size"
+                [class.is-active]="facade.size() === size"
+                [attr.aria-pressed]="facade.size() === size"
+                (click)="facade.setSize(size)"
+              >
+                {{ size }}
+              </button>
+            }
+          </div>
+        </div>
+
+        <div class="builder__control">
+          <label class="builder__label" for="builder-grind">
+            {{ 'buildBox.steps.grind' | transloco }}
+          </label>
+          <p-select
+            inputId="builder-grind"
+            styleClass="builder__grind"
+            [options]="grindOptions()"
+            optionLabel="label"
+            optionValue="value"
+            [ngModel]="facade.grind()"
+            (onChange)="onGrind($event.value)"
+            [ariaLabel]="'buildBox.grindLabel' | transloco"
+          />
+        </div>
+      </div>
+    </div>
+
+    <aside class="summary surface" [attr.aria-label]="'buildBox.summary.title' | transloco">
+      <h2>{{ 'buildBox.summary.title' | transloco }}</h2>
+
+      @if (facade.count() === 0) {
+        <p class="summary__empty">{{ 'buildBox.summary.empty' | transloco }}</p>
+      } @else {
+        <ul class="summary__list">
+          @for (product of facade.selectedProducts(); track product.id) {
+            <li>
+              <span>{{ product.name }}</span>
+              <span>{{ money(facade.priceOf(product)) }}</span>
+            </li>
+          }
+        </ul>
+
+        <dl class="summary__totals">
+          <div>
+            <dt>{{ 'buildBox.summary.subtotal' | transloco }}</dt>
+            <dd>{{ money(facade.subtotalEgp()) }}</dd>
+          </div>
+          @if (facade.discountEgp() > 0) {
+            <div class="summary__discount">
+              <dt>{{ 'buildBox.summary.discount' | transloco }}</dt>
+              <dd>− {{ money(facade.discountEgp()) }}</dd>
+            </div>
+          }
+          <div>
+            <dt>{{ 'buildBox.summary.shipping' | transloco }}</dt>
+            <dd>
+              @if (facade.shippingEgp() === 0) {
+                {{ 'buildBox.summary.free' | transloco }}
+              } @else {
+                {{ money(facade.shippingEgp()) }}
+              }
+            </dd>
+          </div>
+          <div class="summary__total">
+            <dt>{{ 'buildBox.summary.total' | transloco }}</dt>
+            <dd>{{ money(facade.totalEgp()) }}</dd>
+          </div>
+        </dl>
+      }
+
+      <button
+        class="btn btn--primary summary__add"
+        type="button"
+        [disabled]="!facade.ready()"
+        (click)="facade.add()"
+      >
+        <ror-icon name="box" [size]="18" />
+        {{ 'buildBox.add' | transloco }}
+      </button>
+
+      @if (!facade.ready() && facade.count() > 0) {
+        <p class="summary__hint">
+          {{ 'buildBox.needMore' | transloco: { count: 4 - facade.count() } }}
+        </p>
+      }
+
+      @if (facade.added()) {
+        <p class="summary__added" role="status">
+          <ror-icon name="check" [size]="16" />
+          {{ 'buildBox.added' | transloco }}
+          <a [routerLink]="cartLink()">{{ 'core.actions.openCart' | transloco }}</a>
+        </p>
+      }
+    </aside>
+  </div>
+</section>

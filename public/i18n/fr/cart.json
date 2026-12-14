@@ -1,0 +1,40 @@
+{
+  "seo": {
+    "title": "Votre panier | ROR Café de spécialité",
+    "description": "Vérifiez votre commande ROR, ajustez formats et quantités, puis passez au paiement à la livraison partout en Égypte."
+  },
+  "title": "Votre panier",
+  "lede": "Les sachets sont torréfiés après votre commande. Vous pouvez encore modifier les quantités ou retirer une ligne.",
+  "empty": {
+    "title": "Votre panier vous attend",
+    "body": "Commencez par la meilleure vente de la semaine, ou composez une box de quatre origines et économisez 15 %.",
+    "cta": "Voir les cafés",
+    "boxCta": "Composer ma box"
+  },
+  "line": {
+    "size": "Format",
+    "grind": "Mouture",
+    "qty": "Quantité",
+    "remove": "Retirer {{name}}",
+    "each": "{{price}} l’unité"
+  },
+  "grindOptions": {
+    "whole": "Grains entiers",
+    "espresso": "Espresso",
+    "filter": "Filtre",
+    "moka": "Moka / turc"
+  },
+  "summary": {
+    "title": "Récapitulatif",
+    "subtotal": "Sous-total",
+    "discount": "Remise box",
+    "shipping": "Livraison",
+    "free": "Offerte",
+    "total": "Total",
+    "freeGap": "Ajoutez {{amount}} pour la livraison offerte.",
+    "freeReached": "Livraison offerte partout en Égypte.",
+    "shippingNote": "Paiement à la livraison · 2 à 5 jours ouvrés · date de torréfaction sur chaque sachet"
+  },
+  "checkout": "Passer au paiement",
+  "continue": "Continuer mes achats"
+}

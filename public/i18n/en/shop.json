@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Shop Specialty Coffee Beans | ROR Egypt",
+    "description": "Eight single-origin coffees roasted weekly in Cairo. Filter by notes, compare SCA scores and choose ¼, ½ or 1 kg with free delivery over EGP 1,500."
+  },
+  "hero": {
+    "eyebrow": "This week’s roast",
+    "title": "Eight origins. One honest cup.",
+    "body": "Every bag is roasted to order on Sunday, cupped at 83+ and shipped within 48 hours. Search by note, origin or mood."
+  },
+  "filters": {
+    "searchLabel": "Search the catalogue",
+    "searchPlaceholder": "Try “chocolate”, “Ethiopia” or “filter”",
+    "sortLabel": "Sort by",
+    "clear": "Clear filters"
+  },
+  "sort": {
+    "featured": "Featured",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "score": "Highest SCA score"
+  },
+  "results": {
+    "count": "{{count}} coffees",
+    "page": "Page {{page}} of {{pages}}"
+  },
+  "empty": {
+    "title": "No coffee matches that search",
+    "body": "Try a broader note, or clear the filters to see all eight origins."
+  },
+  "error": {
+    "title": "The shelf is temporarily empty",
+    "body": "We could not load the catalogue. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "card": {
+    "from": "From",
+    "cta": "Discover"
+  },
+  "badges": {
+    "bestSeller": "Best seller",
+    "new": "New crop",
+    "limited": "Limited lot"
+  },
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next"
+  }
+}

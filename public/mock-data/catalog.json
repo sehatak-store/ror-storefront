@@ -1,0 +1,341 @@
+{
+  "products": [
+    {
+      "id": "p-brazil",
+      "slug": "brazil-natural-chocolate",
+      "name": {
+        "ar": "برازيل ناتشرال شوكولاتة",
+        "en": "Brazil Natural Chocolate",
+        "fr": "Brésil Natural Chocolat"
+      },
+      "notes": {
+        "ar": "شوكولاتة داكنة · بندق · كراميل",
+        "en": "Dark chocolate · hazelnut · caramel",
+        "fr": "Chocolat noir · noisette · caramel"
+      },
+      "description": {
+        "ar": "بن برازيلي طبيعي التحميص، حلو ومتوازن، مثالي للإسبريسو والحليب.",
+        "en": "A natural-process Brazilian with sweetness and body — a house espresso that loves milk.",
+        "fr": "Un Brésil naturel, doux et rond, parfait en espresso et avec du lait."
+      },
+      "origin": { "ar": "البرازيل", "en": "Brazil", "fr": "Brésil" },
+      "process": { "ar": "طبيعي", "en": "Natural", "fr": "Nature" },
+      "roast": { "ar": "متوسط", "en": "Medium", "fr": "Moyenne" },
+      "score": 84,
+      "image": "/assets/mock/hero/beans.jpg",
+      "badge": "bestSeller",
+      "variants": [
+        { "size": "250g", "priceEgp": 320 },
+        { "size": "500g", "priceEgp": 560 },
+        { "size": "1kg", "priceEgp": 980 }
+      ]
+    },
+    {
+      "id": "p-ethiopia",
+      "slug": "ethiopia-yirgacheffe",
+      "name": {
+        "ar": "إثيوبيا يرجاتشيف",
+        "en": "Ethiopia Yirgacheffe",
+        "fr": "Éthiopie Yirgacheffe"
+      },
+      "notes": {
+        "ar": "ياسمين · برغموت · خوخ",
+        "en": "Jasmine · bergamot · peach",
+        "fr": "Jasmin · bergamote · pêche"
+      },
+      "description": {
+        "ar": "قهوة فلتر عطرية من يرجاتشيف، خفيفة وساطعة بتخمير مغسول نظيف.",
+        "en": "A floral washed Yirgacheffe for filter: bright, clean and full of jasmine.",
+        "fr": "Un Yirgacheffe lavé, floral et éclatant, pensé pour la filtration."
+      },
+      "origin": { "ar": "إثيوبيا", "en": "Ethiopia", "fr": "Éthiopie" },
+      "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
+      "roast": { "ar": "فاتح", "en": "Light", "fr": "Claire" },
+      "score": 86,
+      "image": "/assets/mock/hero/hero-pour.jpg",
+      "badge": "new",
+      "variants": [
+        { "size": "250g", "priceEgp": 360 },
+        { "size": "500g", "priceEgp": 640 },
+        { "size": "1kg", "priceEgp": 1120 }
+      ]
+    },
+    {
+      "id": "p-colombia",
+      "slug": "colombia-huila",
+      "name": {
+        "ar": "كولومبيا هويلا",
+        "en": "Colombia Huila",
+        "fr": "Colombie Huila"
+      },
+      "notes": {
+        "ar": "تفاح أحمر · كراميل · حمضيات",
+        "en": "Red apple · caramel · citrus",
+        "fr": "Pomme rouge · caramel · agrumes"
+      },
+      "description": {
+        "ar": "هويلا المغسولة كلاسيكية يومية: حلاوة كراميل وحموضة تفاح مريحة.",
+        "en": "The everyday washed Huila: caramel sweetness with a comfortable apple acidity.",
+        "fr": "Le Huila lavé du quotidien : caramel et acidité de pomme équilibrée."
+      },
+      "origin": { "ar": "كولومبيا", "en": "Colombia", "fr": "Colombie" },
+      "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
+      "roast": { "ar": "متوسط", "en": "Medium", "fr": "Moyenne" },
+      "score": 85,
+      "image": "/assets/mock/hero/cup-dark.jpg",
+      "variants": [
+        { "size": "250g", "priceEgp": 340 },
+        { "size": "500g", "priceEgp": 600 },
+        { "size": "1kg", "priceEgp": 1050 }
+      ]
+    },
+    {
+      "id": "p-kenya",
+      "slug": "kenya-nyeri",
+      "name": { "ar": "كينيا نيري", "en": "Kenya Nyeri", "fr": "Kenya Nyeri" },
+      "notes": {
+        "ar": "كشمش أسود · طماطم · ورد",
+        "en": "Blackcurrant · tomato · rose",
+        "fr": "Cassis · tomate · rose"
+      },
+      "description": {
+        "ar": "نيري قوية الشخصية بحموضة كشمش لاذعة وقوام عصيري — للمنقطعين.",
+        "en": "Bold Nyeri with a juicy blackcurrant acidity — a coffee for the curious.",
+        "fr": "Un Nyeri intense, acidulé de cassis et de texture juteuse."
+      },
+      "origin": { "ar": "كينيا", "en": "Kenya", "fr": "Kenya" },
+      "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
+      "roast": { "ar": "فاتح", "en": "Light", "fr": "Claire" },
+      "score": 87,
+      "image": "/assets/mock/hero/hero-pour.jpg",
+      "badge": "limited",
+      "variants": [
+        { "size": "250g", "priceEgp": 380 },
+        { "size": "500g", "priceEgp": 680 },
+        { "size": "1kg", "priceEgp": 1180 }
+      ]
+    },
+    {
+      "id": "p-guatemala",
+      "slug": "guatemala-antigua",
+      "name": {
+        "ar": "جواتيمالا أنتيجوا",
+        "en": "Guatemala Antigua",
+        "fr": "Guatemala Antigua"
+      },
+      "notes": {
+        "ar": "كاكاو · برتقال · سكر بني",
+        "en": "Cocoa · orange · brown sugar",
+        "fr": "Cacao · orange · sucre roux"
+      },
+      "description": {
+        "ar": "أنتيجوا متوسطة التحميص، كاكاوية ودافئة، مناسبة للفلتر والموكا.",
+        "en": "Medium-roasted Antigua with cocoa and orange — lovely in filter or moka.",
+        "fr": "Un Antigua torréfié moyen, cacao et orange, en filtre ou moka."
+      },
+      "origin": { "ar": "جواتيمالا", "en": "Guatemala", "fr": "Guatemala" },
+      "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
+      "roast": { "ar": "متوسط داكن", "en": "Medium-dark", "fr": "Moyenne foncée" },
+      "score": 84,
+      "image": "/assets/mock/hero/beans.jpg",
+      "variants": [
+        { "size": "250g", "priceEgp": 330 },
+        { "size": "500g", "priceEgp": 580 },
+        { "size": "1kg", "priceEgp": 1010 }
+      ]
+    },
+    {
+      "id": "p-sumatra",
+      "slug": "sumatra-mandheling",
+      "name": {
+        "ar": "سومطرة ماندهلينج",
+        "en": "Sumatra Mandheling",
+        "fr": "Sumatra Mandheling"
+      },
+      "notes": {
+        "ar": "خشب الأرز · شوكولاتة داكنة · تبغ",
+        "en": "Cedar · dark chocolate · tobacco",
+        "fr": "Cèdre · chocolat noir · tabac"
+      },
+      "description": {
+        "ar": "ماندهلينج غليظ وترابي بتخمير رطب، لأصحاب الإسبريسو القوي.",
+        "en": "Earthy, syrupy Mandheling for a heavy espresso with dark chocolate depth.",
+        "fr": "Un Mandheling terreux et sirupeux, pour un espresso profond."
+      },
+      "origin": { "ar": "إندونيسيا", "en": "Indonesia", "fr": "Indonésie" },
+      "process": { "ar": "رطب", "en": "Wet-hulled", "fr": "Humide" },
+      "roast": { "ar": "داكن", "en": "Dark", "fr": "Foncée" },
+      "score": 83,
+      "image": "/assets/mock/hero/cup-dark.jpg",
+      "variants": [
+        { "size": "250g", "priceEgp": 310 },
+        { "size": "500g", "priceEgp": 550 },
+        { "size": "1kg", "priceEgp": 960 }
+      ]
+    },
+    {
+      "id": "p-costa-rica",
+      "slug": "costa-rica-tarrazu",
+      "name": {
+        "ar": "كوستاريكا تارازو",
+        "en": "Costa Rica Tarrazú",
+        "fr": "Costa Rica Tarrazú"
+      },
+      "notes": {
+        "ar": "عسل · خوخ · لوز",
+        "en": "Honey · peach · almond",
+        "fr": "Miel · pêche · amande"
+      },
+      "description": {
+        "ar": "تارازو معالجة عسليًا، حلوة وناعمة بلمسة لوز في النهاية.",
+        "en": "Honey-processed Tarrazú: sweet, silky and finishing on almond.",
+        "fr": "Un Tarrazú honey : doux, soyeux, sur une finale d’amande."
+      },
+      "origin": { "ar": "كوستاريكا", "en": "Costa Rica", "fr": "Costa Rica" },
+      "process": { "ar": "عسلي", "en": "Honey", "fr": "Honey" },
+      "roast": { "ar": "متوسط", "en": "Medium", "fr": "Moyenne" },
+      "score": 86,
+      "image": "/assets/mock/hero/hero-pour.jpg",
+      "variants": [
+        { "size": "250g", "priceEgp": 370 },
+        { "size": "500g", "priceEgp": 660 },
+        { "size": "1kg", "priceEgp": 1150 }
+      ]
+    },
+    {
+      "id": "p-rwanda",
+      "slug": "rwanda-gakenke",
+      "name": {
+        "ar": "رواندا جاكينكي",
+        "en": "Rwanda Gakenke",
+        "fr": "Rwanda Gakenke"
+      },
+      "notes": {
+        "ar": "شاي · ليمون · توت أحمر",
+        "en": "Black tea · lemon · red berry",
+        "fr": "Thé noir · citron · baie rouge"
+      },
+      "description": {
+        "ar": "جاكينكي مغسولة خفيفة تشبه الشاي، حموضة ليمون نظيفة.",
+        "en": "A tea-like washed Gakenke with clean lemon acidity and red berry.",
+        "fr": "Un Gakenke lavé, léger et théié, acidulé de citron."
+      },
+      "origin": { "ar": "رواندا", "en": "Rwanda", "fr": "Rwanda" },
+      "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
+      "roast": { "ar": "فاتح", "en": "Light", "fr": "Claire" },
+      "score": 85,
+      "image": "/assets/mock/hero/beans.jpg",
+      "variants": [
+        { "size": "250g", "priceEgp": 350 },
+        { "size": "500g", "priceEgp": 620 },
+        { "size": "1kg", "priceEgp": 1080 }
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "b-explorer",
+      "slug": "explorer-box",
+      "name": { "ar": "علبة المستكشف", "en": "The Explorer Box", "fr": "La Box Explorateur" },
+      "description": {
+        "ar": "أربعة أصول مختلفة، 250 جم لكل نوع، مع بطاقات تذوق.",
+        "en": "Four origins, 250g each, with tasting cards for every bag.",
+        "fr": "Quatre origines, 250 g chacune, avec fiches de dégustation."
+      },
+      "image": "/assets/mock/hero/beans.jpg",
+      "itemSlugs": ["brazil-natural-chocolate", "ethiopia-yirgacheffe", "kenya-nyeri", "costa-rica-tarrazu"],
+      "priceEgp": 1200,
+      "compareAtEgp": 1430,
+      "badge": "bestSeller"
+    },
+    {
+      "id": "b-espresso",
+      "slug": "espresso-box",
+      "name": { "ar": "علبة الإسبريسو", "en": "The Espresso Box", "fr": "La Box Espresso" },
+      "description": {
+        "ar": "ثلاثة بنات للإسبريسو مع وصفة ضبط المطحنة.",
+        "en": "Three espresso-friendly coffees plus a dial-in recipe card.",
+        "fr": "Trois cafés espresso et une fiche de réglage."
+      },
+      "image": "/assets/mock/hero/cup-dark.jpg",
+      "itemSlugs": ["brazil-natural-chocolate", "colombia-huila", "sumatra-mandheling"],
+      "priceEgp": 960,
+      "compareAtEgp": 1080
+    },
+    {
+      "id": "b-filter",
+      "slug": "filter-box",
+      "name": { "ar": "علبة الفلتر", "en": "The Filter Box", "fr": "La Box Filtre" },
+      "description": {
+        "ar": "ثلاثة بنات مغسولة وفاتحة لتحضير V60 وChemex.",
+        "en": "Three washed, light roasts built for V60 and Chemex.",
+        "fr": "Trois cafés lavés et clairs pour V60 et Chemex."
+      },
+      "image": "/assets/mock/hero/hero-pour.jpg",
+      "itemSlugs": ["ethiopia-yirgacheffe", "kenya-nyeri", "rwanda-gakenke"],
+      "priceEgp": 1020,
+      "compareAtEgp": 1140
+    },
+    {
+      "id": "b-gift",
+      "slug": "gift-box",
+      "name": { "ar": "علبة الهدية", "en": "The Gift Box", "fr": "La Box Cadeau" },
+      "description": {
+        "ar": "نوعان مختاران بعناية مع كوب ROR وبطاقة إهداء.",
+        "en": "Two curated coffees with an ROR cup and a handwritten card.",
+        "fr": "Deux cafés choisis, une tasse ROR et une carte."
+      },
+      "image": "/assets/mock/hero/cup-dark.jpg",
+      "itemSlugs": ["brazil-natural-chocolate", "guatemala-antigua"],
+      "priceEgp": 850,
+      "compareAtEgp": 980
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-brew",
+      "slug": "home-brewing-basics",
+      "title": { "ar": "أساسيات التحضير المنزلي", "en": "Home Brewing Basics", "fr": "Les bases du café maison" },
+      "level": "beginner",
+      "summary": {
+        "ar": "نسبة القهوة للماء، الطحن، وV60 خطوة بخطوة.",
+        "en": "Ratio, grind and a repeatable V60 recipe — start pulling better cups at home.",
+        "fr": "Ratio, mouture et recette V60 reproductible pour progresser à la maison."
+      },
+      "durationHours": 3,
+      "priceEgp": 1200,
+      "seats": 8,
+      "nextDate": "2027-01-16T10:00:00+02:00"
+    },
+    {
+      "id": "c-espresso",
+      "slug": "espresso-dialing",
+      "title": { "ar": "ضبط الإسبريسو", "en": "Espresso Dialing", "fr": "Réglage de l’espresso" },
+      "level": "intermediate",
+      "summary": {
+        "ar": "ضبط المطحنة، الجرعة، الزمن، وتقييم الاستخلاص على الماكينة.",
+        "en": "Grind, dose, yield and time — diagnose extraction on a real machine.",
+        "fr": "Mouture, dose, rendement et temps : diagnostiquer l’extraction."
+      },
+      "durationHours": 4,
+      "priceEgp": 1800,
+      "seats": 6,
+      "nextDate": "2027-02-06T10:00:00+02:00"
+    },
+    {
+      "id": "c-sensory",
+      "slug": "sensory-pro",
+      "title": { "ar": "التذوق الاحترافي", "en": "Sensory Pro", "fr": "Sensory Pro" },
+      "level": "pro",
+      "summary": {
+        "ar": "بروتوكول SCA، عيوب الكوب، وبناء قاموس تذوق شخصي.",
+        "en": "SCA protocol, cup defects and building a personal tasting vocabulary.",
+        "fr": "Protocole SCA, défauts en tasse et vocabulaire de dégustation."
+      },
+      "durationHours": 6,
+      "priceEgp": 2800,
+      "seats": 6,
+      "nextDate": "2027-03-06T09:00:00+02:00"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "seo": {
+    "title": "ROR | Specialty Coffee Roasted Weekly in Egypt — Nationwide Delivery",
+    "description": "Single-origin beans roasted weekly in Cairo, cupped at SCA 83+, with ¼ / ½ / 1 kg sizes and your choice of grind. Delivered across Egypt in 2–5 days."
+  },
+  "hero": {
+    "eyebrow": "Roasted weekly in Cairo",
+    "title": "Specialty coffee. Single origin. Poured into your cup.",
+    "lede": "Single-origin beans, roasted weekly in Cairo and cupped at SCA 83+. Pick a size, choose your grind, and get it fresh in 2–5 days.",
+    "primaryCta": "Shop beans",
+    "secondaryCta": "Build your box",
+    "imageAlt": "A specialty coffee cup on a dark table",
+    "cupLabel": "Espresso",
+    "cupNote": "25 seconds",
+    "card": {
+      "badge": "Best seller",
+      "cta": "Discover"
+    },
+    "trust": {
+      "shipping": "Nationwide delivery in 2–5 days",
+      "roast": "Freshly roasted every week",
+      "score": "SCA 83+ score"
+    },
+    "scroll": "Explore"
+  },
+  "ticker": {
+    "aria": "ROR announcements",
+    "pause": "Pause ticker",
+    "play": "Play ticker"
+  },
+  "box": {
+    "eyebrow": "Build your box",
+    "title": "Four beans. One box. Your rules.",
+    "body": "Pick four coffees, choose your size and grind, and we roast and ship them together.",
+    "cta": "Start building",
+    "chip": "Grind of your choice",
+    "imageAlt": "Roasted coffee beans on a dark background"
+  }
+}

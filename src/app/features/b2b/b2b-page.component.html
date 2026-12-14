@@ -1,0 +1,101 @@
+<ror-page-hero
+  [eyebrow]="'content.b2b.hero.eyebrow' | transloco"
+  [title]="'content.b2b.hero.title' | transloco"
+  [body]="'content.b2b.hero.body' | transloco"
+/>
+
+<section class="b2b section">
+  <div class="container b2b__layout">
+    <div class="b2b__benefits">
+      <h2>{{ 'content.b2b.benefitsTitle' | transloco }}</h2>
+      <div class="b2b__benefit">
+        <span class="b2b__icon"><ror-icon name="spark" [size]="20" /></span>
+        <div>
+          <h3>{{ 'content.b2b.benefits.one.title' | transloco }}</h3>
+          <p>{{ 'content.b2b.benefits.one.body' | transloco }}</p>
+        </div>
+      </div>
+      <div class="b2b__benefit">
+        <span class="b2b__icon"><ror-icon name="bean" [size]="20" /></span>
+        <div>
+          <h3>{{ 'content.b2b.benefits.two.title' | transloco }}</h3>
+          <p>{{ 'content.b2b.benefits.two.body' | transloco }}</p>
+        </div>
+      </div>
+      <div class="b2b__benefit">
+        <span class="b2b__icon"><ror-icon name="truck" [size]="20" /></span>
+        <div>
+          <h3>{{ 'content.b2b.benefits.three.title' | transloco }}</h3>
+          <p>{{ 'content.b2b.benefits.three.body' | transloco }}</p>
+        </div>
+      </div>
+    </div>
+
+    @if (inquiry.reference(); as reference) {
+      <div class="b2b__success surface">
+        <span class="b2b__success-icon"><ror-icon name="check" [size]="28" /></span>
+        <h2>{{ 'content.b2b.success.title' | transloco }}</h2>
+        <p>{{ 'content.b2b.success.body' | transloco: { reference } }}</p>
+        <button class="btn btn--outline" type="button" (click)="inquiry.reset()">
+          {{ 'content.b2b.success.again' | transloco }}
+        </button>
+      </div>
+    } @else {
+      <form class="b2b__form surface" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <h2>{{ 'content.b2b.form.title' | transloco }}</h2>
+
+        <label class="field">
+          <span>{{ 'content.b2b.form.business' | transloco }}</span>
+          <input type="text" formControlName="business" autocomplete="organization" />
+        </label>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>{{ 'content.b2b.form.name' | transloco }}</span>
+            <input type="text" formControlName="name" autocomplete="name" />
+          </label>
+          <label class="field">
+            <span>{{ 'content.b2b.form.phone' | transloco }}</span>
+            <input type="tel" formControlName="phone" autocomplete="tel" dir="ltr" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>{{ 'content.b2b.form.email' | transloco }}</span>
+          <input type="email" formControlName="email" autocomplete="email" dir="ltr" />
+        </label>
+
+        <label class="field" for="b2b-volume">
+          <span>{{ 'content.b2b.form.volume' | transloco }}</span>
+          <p-select
+            inputId="b2b-volume"
+            styleClass="field__select"
+            [options]="volumeOptions()"
+            optionLabel="label"
+            optionValue="value"
+            formControlName="volume"
+            [ariaLabel]="'content.b2b.form.volume' | transloco"
+          />
+        </label>
+
+        <label class="field">
+          <span>{{ 'content.b2b.form.message' | transloco }}</span>
+          <textarea formControlName="message" rows="3"></textarea>
+        </label>
+
+        @if (form.touched && form.invalid) {
+          <p class="b2b__error">{{ 'content.b2b.errors.required' | transloco }}</p>
+        }
+        @if (inquiry.error()) {
+          <p class="b2b__error" role="alert">{{ 'content.b2b.errors.failed' | transloco }}</p>
+        }
+
+        <button class="btn btn--primary b2b__submit" type="submit" [disabled]="inquiry.sending()">
+          {{
+            (inquiry.sending() ? 'content.b2b.form.sending' : 'content.b2b.form.submit') | transloco
+          }}
+        </button>
+      </form>
+    }
+  </div>
+</section>

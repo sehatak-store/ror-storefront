@@ -1,0 +1,36 @@
+<ror-hero />
+<ror-ticker />
+
+<section class="home-box" aria-labelledby="home-box-title">
+  <span class="glow glow--coral home-box__glow" aria-hidden="true"></span>
+
+  <div class="container">
+    <div class="home-box__card">
+      <div class="home-box__copy">
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          {{ 'home.box.eyebrow' | transloco }}
+        </p>
+        <h2 id="home-box-title" class="section-title">{{ 'home.box.title' | transloco }}</h2>
+        <p class="section-lede">{{ 'home.box.body' | transloco }}</p>
+        <a class="btn btn--outline" [routerLink]="link('build-box')">
+          {{ 'home.box.cta' | transloco }}
+          <ror-icon class="icon-arrow" name="arrow" [size]="18" />
+        </a>
+      </div>
+
+      <div class="home-box__media">
+        <img
+          ngSrc="/assets/mock/hero/beans.jpg"
+          fill
+          sizes="(max-width: 900px) 90vw, 40vw"
+          [alt]="'home.box.imageAlt' | transloco"
+        />
+        <ul class="home-box__chips">
+          <li>4 × 250g</li>
+          <li>{{ 'home.box.chip' | transloco }}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

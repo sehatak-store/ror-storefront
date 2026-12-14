@@ -1,0 +1,62 @@
+<div class="menu">
+  <h2 id="ror-menu-title" class="sr-only">{{ 'core.a11y.mainNav' | transloco }}</h2>
+
+  <div class="menu__top">
+    <ror-logo />
+    <button
+      class="menu__close"
+      type="button"
+      (click)="closed.emit('dismiss')"
+      [attr.aria-label]="'core.a11y.closeMenu' | transloco"
+    >
+      <ror-icon name="close" [size]="19" />
+    </button>
+  </div>
+
+  <p class="menu__subtitle">{{ 'layout.header.menuSubtitle' | transloco }}</p>
+
+  <nav class="menu__nav" [attr.aria-label]="'core.a11y.mainNav' | transloco">
+    @for (item of config.site.nav; track item.path) {
+      <a class="menu__link" [routerLink]="link(item.path)" (click)="closed.emit('navigate')">
+        <ror-icon [name]="item.icon" [size]="18" />
+        <span>{{ item.labelKey | transloco }}</span>
+        <ror-icon class="menu__chevron icon-arrow" name="arrow" [size]="16" />
+      </a>
+    }
+  </nav>
+
+  <div class="menu__lang">
+    <span class="menu__label">{{ 'core.language.label' | transloco }}</span>
+    <ror-language-switcher (changed)="closed.emit('navigate')" />
+  </div>
+
+  <div class="menu__contact">
+    <a [href]="config.site.contact.phoneHref">
+      <ror-icon name="phone" [size]="17" />
+      <span dir="ltr">{{ config.site.contact.phoneDisplay }}</span>
+    </a>
+    <a [href]="'mailto:' + config.site.contact.email">
+      <ror-icon name="mail" [size]="17" />
+      <span>{{ config.site.contact.email }}</span>
+    </a>
+    <a [href]="config.site.contact.whatsappHref" target="_blank" rel="noopener">
+      <ror-icon name="whatsapp" [size]="17" />
+      <span>{{ 'layout.footer.whatsapp' | transloco }}</span>
+    </a>
+  </div>
+
+  <ul class="menu__socials">
+    @for (social of config.site.socials; track social.href) {
+      <li>
+        <a
+          [href]="social.href"
+          target="_blank"
+          rel="noopener"
+          [attr.aria-label]="'layout.footer.socialAria' | transloco: { network: social.label }"
+        >
+          <ror-icon [name]="social.icon" [size]="18" />
+        </a>
+      </li>
+    }
+  </ul>
+</div>

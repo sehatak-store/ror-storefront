@@ -1,0 +1,62 @@
+/* Shared keyframes for the cinematic layer. JS-driven motion checks MotionService. */
+@keyframes ror-word-in {
+  from {
+    transform: translate3d(0, 110%, 0) rotate(2deg);
+  }
+  to {
+    transform: translate3d(0, 0, 0) rotate(0);
+  }
+}
+
+@keyframes ror-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--bean-rotate, 0deg));
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(calc(var(--bean-rotate, 0deg) + 6deg));
+  }
+}
+
+@keyframes ror-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes ror-steam {
+  0% {
+    stroke-dashoffset: 90;
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  25% {
+    opacity: 0.75;
+  }
+  70% {
+    opacity: 0.45;
+  }
+  100% {
+    stroke-dashoffset: -60;
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+}
+
+@keyframes ror-pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 74, 0.35);
+  }
+  100% {
+    box-shadow: 0 0 0 18px rgba(255, 107, 74, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ror-animated {
+    animation: none !important;
+  }
+}

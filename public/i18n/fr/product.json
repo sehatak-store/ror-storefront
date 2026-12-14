@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "{{name}} — Café mono-origine | ROR",
+    "description": "{{name}} de {{origin}} : {{notes}}. Torréfié chaque semaine au Caire, score SCA {{score}}, disponible en ¼, ½ et 1 kg avec la mouture de votre choix."
+  },
+  "back": "Retour à la boutique",
+  "origin": "Origine",
+  "process": "Procédé",
+  "roast": "Torréfaction",
+  "score": "Score SCA",
+  "notesTitle": "Dans la tasse",
+  "detailsTitle": "Détails du lot",
+  "size": "Format",
+  "grind": "Mouture",
+  "grindOptions": {
+    "whole": "Grains entiers",
+    "espresso": "Espresso",
+    "filter": "Filtre",
+    "moka": "Moka / turc"
+  },
+  "addToCart": "Ajouter au panier",
+  "added": "Ajouté au panier",
+  "addedHint": "Ouvrez le panier pour vérifier votre sachet.",
+  "shipping": "Torréfié le dimanche · expédié sous 48 h · livraison en 2 à 5 jours",
+  "brew": {
+    "title": "Notre recette maison",
+    "body": "18 g de café · 300 g d’eau à 93 °C · 2:45 au total. Prégonflez 40 secondes, puis versez en deux cercles doux."
+  },
+  "notFound": {
+    "title": "Ce lot est épuisé",
+    "body": "Le café que vous cherchez n’est plus disponible. Parcourez plutôt les huit origines de la semaine."
+  }
+}

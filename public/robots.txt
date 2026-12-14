@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Cart, checkout and account are user state; they stay out of the index.
+Disallow: /ar/cart
+Disallow: /ar/checkout
+Disallow: /ar/account
+Disallow: /en/cart
+Disallow: /en/checkout
+Disallow: /en/account
+Disallow: /fr/cart
+Disallow: /fr/checkout
+Disallow: /fr/account
+
+Sitemap: https://ror.coffee/sitemap.xml

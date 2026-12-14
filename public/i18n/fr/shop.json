@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Boutique de cafés de spécialité | ROR Égypte",
+    "description": "Huit cafés mono-origine torréfiés chaque semaine au Caire. Filtrez par notes, comparez les scores SCA et choisissez ¼, ½ ou 1 kg avec livraison offerte dès 1 500 EGP."
+  },
+  "hero": {
+    "eyebrow": "La torréfaction de la semaine",
+    "title": "Huit origines. Une tasse honnête.",
+    "body": "Chaque sachet est torréfié à la commande le dimanche, évalué à 83+ et expédié sous 48 heures. Cherchez par note, origine ou envie."
+  },
+  "filters": {
+    "searchLabel": "Rechercher dans le catalogue",
+    "searchPlaceholder": "Essayez « chocolat », « Éthiopie » ou « filtre »",
+    "sortLabel": "Trier par",
+    "clear": "Effacer les filtres"
+  },
+  "sort": {
+    "featured": "Sélection",
+    "priceAsc": "Prix croissant",
+    "priceDesc": "Prix décroissant",
+    "score": "Meilleur score SCA"
+  },
+  "results": {
+    "count": "{{count}} cafés",
+    "page": "Page {{page}} sur {{pages}}"
+  },
+  "empty": {
+    "title": "Aucun café ne correspond",
+    "body": "Essayez une note plus large ou effacez les filtres pour voir les huit origines."
+  },
+  "error": {
+    "title": "L’étagère est vide pour l’instant",
+    "body": "Impossible de charger le catalogue. Vérifiez votre connexion et réessayez.",
+    "retry": "Réessayer"
+  },
+  "card": {
+    "from": "Dès",
+    "cta": "Découvrir"
+  },
+  "badges": {
+    "bestSeller": "Meilleure vente",
+    "new": "Nouvelle récolte",
+    "limited": "Lot limité"
+  },
+  "pagination": {
+    "prev": "Précédent",
+    "next": "Suivant"
+  }
+}

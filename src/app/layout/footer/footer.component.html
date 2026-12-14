@@ -1,0 +1,80 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a [routerLink]="link('')" [attr.aria-label]="'layout.header.home' | transloco">
+          <ror-logo />
+        </a>
+        <p class="site-footer__tagline">{{ tagline() }}</p>
+        <ul class="site-footer__socials">
+          @for (social of config.site.socials; track social.href) {
+            <li>
+              <a
+                [href]="social.href"
+                target="_blank"
+                rel="noopener"
+                [attr.aria-label]="
+                  'layout.footer.socialAria' | transloco: { network: social.label }
+                "
+              >
+                <ror-icon [name]="social.icon" [size]="17" />
+              </a>
+            </li>
+          }
+          <li>
+            <a
+              [href]="config.site.contact.whatsappHref"
+              target="_blank"
+              rel="noopener"
+              [attr.aria-label]="'layout.footer.whatsapp' | transloco"
+            >
+              <ror-icon name="whatsapp" [size]="17" />
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      @for (group of config.site.footerGroups; track group.titleKey) {
+        <nav class="site-footer__group">
+          <h2 class="site-footer__heading">{{ group.titleKey | transloco }}</h2>
+          <ul>
+            @for (item of group.links; track item.path) {
+              <li>
+                <a [routerLink]="link(item.path)">{{ item.labelKey | transloco }}</a>
+              </li>
+            }
+          </ul>
+        </nav>
+      }
+
+      <div class="site-footer__contact">
+        <h2 class="site-footer__heading">{{ 'layout.footer.contactTitle' | transloco }}</h2>
+        <a [href]="config.site.contact.phoneHref">
+          <ror-icon name="phone" [size]="16" />
+          <span dir="ltr">{{ config.site.contact.phoneDisplay }}</span>
+        </a>
+        <a [href]="'mailto:' + config.site.contact.email">
+          <ror-icon name="mail" [size]="16" />
+          <span>{{ config.site.contact.email }}</span>
+        </a>
+        <p>
+          <ror-icon name="pin" [size]="16" />
+          <span>{{ address() }}</span>
+        </p>
+        <p class="site-footer__hours">{{ hours() }}</p>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>{{ 'layout.footer.copyright' | transloco: { year: year } }}</p>
+      <p class="site-footer__payment">{{ 'layout.footer.payment' | transloco }}</p>
+      <ul class="site-footer__policies">
+        @for (policy of config.site.policies; track policy.path) {
+          <li>
+            <a [routerLink]="link(policy.path)">{{ policy.labelKey | transloco }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</footer>

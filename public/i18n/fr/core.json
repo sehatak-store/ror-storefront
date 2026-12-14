@@ -1,0 +1,31 @@
+{
+  "actions": {
+    "shopBeans": "Découvrir les cafés",
+    "buildBox": "Composer votre box",
+    "viewAll": "Tout voir",
+    "backHome": "Retour à l’accueil",
+    "openCart": "Ouvrir le panier",
+    "close": "Fermer",
+    "discover": "Découvrir"
+  },
+  "a11y": {
+    "skip": "Aller au contenu",
+    "mainNav": "Navigation principale",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "pauseTicker": "Mettre les annonces en pause",
+    "playTicker": "Lire les annonces",
+    "cartCount": "Panier, {{count}} articles",
+    "language": "Changer de langue"
+  },
+  "language": {
+    "label": "Langue",
+    "ar": "العربية",
+    "en": "English",
+    "fr": "Français"
+  },
+  "units": {
+    "from": "À partir de",
+    "egp": "EGP"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "Paiement | ROR Café de spécialité",
+    "description": "Finalisez votre commande ROR avec paiement à la livraison partout en Égypte. Torréfié dimanche, expédié sous 48 heures."
+  },
+  "title": "Paiement",
+  "lede": "Paiement à la livraison, partout en Égypte. Aucun compte requis.",
+  "form": {
+    "title": "Détails de livraison",
+    "name": "Nom complet",
+    "phone": "Numéro de mobile",
+    "email": "E-mail (facultatif)",
+    "governorate": "Gouvernorat",
+    "address": "Adresse",
+    "notes": "Notes de commande (facultatif)",
+    "notesPlaceholder": "Étage, point de repère, heure de livraison préférée…"
+  },
+  "errors": {
+    "name": "Saisissez votre nom complet.",
+    "phone": "Saisissez un mobile égyptien, par exemple 01012345678.",
+    "email": "Saisissez un e-mail valide ou laissez vide.",
+    "governorate": "Choisissez votre gouvernorat.",
+    "address": "Ajoutez une adresse avec un point de repère.",
+    "emptyCart": "Ajoutez au moins un sachet avant de payer."
+  },
+  "payment": {
+    "title": "Paiement",
+    "cod": "Paiement à la livraison",
+    "codHint": "Payez le livreur à la réception. Aucune donnée bancaire demandée.",
+    "secure": "Vos coordonnées servent uniquement à livrer cette commande."
+  },
+  "summary": {
+    "title": "Votre commande",
+    "subtotal": "Sous-total",
+    "discount": "Remise box",
+    "shipping": "Livraison",
+    "free": "Offerte",
+    "total": "Total"
+  },
+  "place": "Commander · {{total}}",
+  "placing": "Commande en cours…",
+  "error": "Impossible de valider la commande. Vérifiez vos informations et réessayez.",
+  "governorates": {
+    "cairo": "Le Caire",
+    "giza": "Gizeh",
+    "alexandria": "Alexandrie",
+    "delta": "Delta",
+    "upperEgypt": "Haute-Égypte",
+    "canal": "Villes du canal",
+    "redSea": "Mer Rouge",
+    "sinai": "Sinaï"
+  },
+  "success": {
+    "eyebrow": "Commande confirmée",
+    "title": "La torréfaction est pour nous.",
+    "body": "La commande {{number}} est confirmée. Nous vous appellerons au numéro indiqué avant l’expédition.",
+    "cta": "Retour à la boutique",
+    "summary": "Une confirmation a été envoyée à votre e-mail si vous l’avez fourni."
+  }
+}

@@ -1,0 +1,37 @@
+<ror-page-hero
+  [eyebrow]="'content.faq.hero.eyebrow' | transloco"
+  [title]="'content.faq.hero.title' | transloco"
+  [body]="'content.faq.hero.body' | transloco"
+/>
+
+<section class="faq section">
+  <div class="container faq__layout">
+    <div class="faq__main">
+      <p-accordion [value]="openPanels" [multiple]="true" styleClass="faq__accordion">
+        @for (item of items(); track item.id) {
+          <p-accordion-panel [value]="item.id">
+            <p-accordion-header>{{ item.question }}</p-accordion-header>
+            <p-accordion-content>
+              <p>{{ item.answer }}</p>
+            </p-accordion-content>
+          </p-accordion-panel>
+        }
+      </p-accordion>
+    </div>
+
+    <aside class="faq__aside surface">
+      <span class="faq__icon" aria-hidden="true">
+        <ror-icon name="mail" [size]="24" />
+      </span>
+      <h2>{{ 'content.faq.stillTitle' | transloco }}</h2>
+      <p>{{ 'content.faq.stillBody' | transloco }}</p>
+      <a class="btn btn--primary" [routerLink]="contactLink()">
+        {{ 'content.faq.contact' | transloco }}
+        <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+      </a>
+      <a class="faq__shop" [routerLink]="shopLink()">
+        {{ 'core.actions.shopBeans' | transloco }}
+      </a>
+    </aside>
+  </div>
+</section>

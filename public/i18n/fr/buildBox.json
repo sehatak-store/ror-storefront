@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Composez votre box café | ROR",
+    "description": "Choisissez quatre cafés mono-origine, votre format et votre mouture : ROR les torréfie ensemble pour une seule livraison en Égypte."
+  },
+  "hero": {
+    "eyebrow": "Composez votre box",
+    "title": "Quatre sachets. Vos règles.",
+    "body": "Choisissez quatre cafés. Nous les torréfions le même dimanche, les emballons ensemble et appliquons 15 % de remise."
+  },
+  "steps": {
+    "beans": "1. Choisissez quatre cafés",
+    "size": "2. Choisissez un format",
+    "grind": "3. Choisissez une mouture"
+  },
+  "selected": "{{count}} sur 4 sélectionnés",
+  "sizeLabel": "Format",
+  "grindLabel": "Mouture",
+  "summary": {
+    "title": "Votre box",
+    "subtotal": "Sous-total cafés",
+    "discount": "Remise box",
+    "shipping": "Livraison",
+    "free": "Offerte",
+    "total": "Total",
+    "empty": "Choisissez un premier café pour voir le prix."
+  },
+  "add": "Ajouter les quatre sachets",
+  "added": "Votre box est dans le panier",
+  "needMore": "Choisissez encore {{count}} café(s) pour compléter la box.",
+  "grindOptions": {
+    "whole": "Grains entiers",
+    "espresso": "Espresso",
+    "filter": "Filtre",
+    "moka": "Moka / turc"
+  }
+}

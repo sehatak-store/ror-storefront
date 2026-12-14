@@ -1,0 +1,31 @@
+{
+  "actions": {
+    "shopBeans": "تسوّق البن",
+    "buildBox": "ابنِ علبتك",
+    "viewAll": "عرض الكل",
+    "backHome": "العودة للرئيسية",
+    "openCart": "فتح السلة",
+    "close": "إغلاق",
+    "discover": "اكتشف"
+  },
+  "a11y": {
+    "skip": "تخطَّ إلى المحتوى",
+    "mainNav": "التنقل الرئيسي",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "pauseTicker": "إيقاف شريط الأخبار",
+    "playTicker": "تشغيل شريط الأخبار",
+    "cartCount": "السلة، {{count}} منتجات",
+    "language": "تغيير اللغة"
+  },
+  "language": {
+    "label": "اللغة",
+    "ar": "العربية",
+    "en": "English",
+    "fr": "Français"
+  },
+  "units": {
+    "from": "من",
+    "egp": "ج.م"
+  }
+}

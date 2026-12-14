@@ -1,0 +1,137 @@
+/* Global primitives shared by every feature (kept tiny on purpose). */
+.container {
+  width: min(100% - (var(--gutter) * 2), var(--container));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  color: var(--mist-strong);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.eyebrow__dot {
+  inline-size: 0.45rem;
+  block-size: 0.45rem;
+  border-radius: 50%;
+  background: var(--coral);
+  box-shadow: 0 0 0 4px var(--coral-soft);
+}
+
+.surface {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+}
+
+/* Buttons: exactly one coral primary per screen, everything else outline/ghost. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-block-size: 3.25rem;
+  padding-inline: 1.6rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.96rem;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform var(--dur) var(--ease),
+    background-color var(--dur-fast) ease,
+    border-color var(--dur-fast) ease,
+    color var(--dur-fast) ease,
+    box-shadow var(--dur) var(--ease);
+}
+
+.btn--primary {
+  background: var(--coral);
+  color: var(--on-coral);
+  box-shadow: 0 14px 34px -18px rgba(255, 107, 74, 0.9);
+}
+
+.btn--primary:hover {
+  background: var(--coral-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px -16px rgba(255, 107, 74, 0.85);
+}
+
+.btn--primary:active {
+  background: var(--coral-press);
+  transform: translateY(0);
+}
+
+.btn--outline {
+  border-color: var(--line);
+  background: rgba(10, 24, 48, 0.28);
+  color: var(--paper);
+}
+
+.btn--outline:hover {
+  border-color: var(--coral-line);
+  color: var(--coral);
+  transform: translateY(-2px);
+}
+
+.btn--sm {
+  min-block-size: 2.6rem;
+  padding-inline: 1.1rem;
+  font-size: 0.85rem;
+}
+
+.icon-arrow {
+  transition: transform var(--dur) var(--ease);
+}
+
+[dir='rtl'] .icon-arrow {
+  transform: scaleX(-1);
+}
+
+.btn:hover .icon-arrow {
+  transform: translateX(3px);
+}
+
+[dir='rtl'] .btn:hover .icon-arrow {
+  transform: scaleX(-1) translateX(3px);
+}
+
+/* Section glow used sparingly to keep the navy cinematic, not busy. */
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(70px);
+  opacity: 0.5;
+  z-index: 0;
+}
+
+.glow--blue {
+  background: radial-gradient(closest-side, rgba(47, 107, 255, 0.45), transparent 70%);
+}
+
+.glow--coral {
+  background: radial-gradient(closest-side, rgba(255, 107, 74, 0.28), transparent 70%);
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+}
+
+.section-lede {
+  max-inline-size: 46ch;
+  color: var(--mist);
+  font-size: 1.02rem;
+}

@@ -1,0 +1,95 @@
+<ror-page-hero
+  [eyebrow]="'layout.nav.account' | transloco"
+  [title]="'account.title' | transloco"
+  [body]="'account.lede' | transloco"
+/>
+
+<section class="account section">
+  <div class="container">
+    @if (facade.user(); as user) {
+      <div class="account__welcome surface">
+        <span class="account__avatar" aria-hidden="true">{{ user.name.slice(0, 1) }}</span>
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          {{ user.email }}
+        </p>
+        <h2>{{ 'account.logged.title' | transloco: { name: user.name } }}</h2>
+        <p>{{ 'account.logged.body' | transloco }}</p>
+
+        <div class="account__orders">
+          <h3>{{ 'account.logged.orders' | transloco }}</h3>
+          <p>{{ 'account.logged.noOrders' | transloco }}</p>
+        </div>
+
+        <div class="account__actions">
+          <a class="btn btn--primary" [routerLink]="shopLink()">
+            {{ 'account.logged.cta' | transloco }}
+            <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+          </a>
+          <button class="btn btn--outline" type="button" (click)="facade.signOut()">
+            {{ 'account.logged.signOut' | transloco }}
+          </button>
+        </div>
+      </div>
+    } @else {
+      <div class="account__layout">
+        <form class="account__panel surface" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <h2>{{ 'account.login.title' | transloco }}</h2>
+
+          <label class="field">
+            <span>{{ 'account.login.email' | transloco }}</span>
+            <input type="email" formControlName="email" autocomplete="email" dir="ltr" />
+            @if (form.controls.email.touched && form.controls.email.invalid) {
+              <small class="field__error">{{ 'account.login.error' | transloco }}</small>
+            }
+          </label>
+
+          <label class="field">
+            <span>{{ 'account.login.password' | transloco }}</span>
+            <input
+              type="password"
+              formControlName="password"
+              autocomplete="current-password"
+              dir="ltr"
+            />
+            @if (form.controls.password.touched && form.controls.password.invalid) {
+              <small class="field__error">{{ 'account.login.error' | transloco }}</small>
+            }
+          </label>
+
+          @if (facade.error()) {
+            <p class="account__error" role="alert">{{ 'account.login.error' | transloco }}</p>
+          }
+
+          <button
+            class="btn btn--primary account__submit"
+            type="submit"
+            [disabled]="facade.loading()"
+          >
+            {{ 'account.login.submit' | transloco }}
+          </button>
+
+          <p class="account__demo">{{ 'account.login.demo' | transloco }}</p>
+        </form>
+
+        <aside class="account__benefits surface">
+          <h2>{{ 'account.benefits.title' | transloco }}</h2>
+          <ul>
+            <li>
+              <ror-icon name="check" [size]="16" />
+              {{ 'account.benefits.one' | transloco }}
+            </li>
+            <li>
+              <ror-icon name="check" [size]="16" />
+              {{ 'account.benefits.two' | transloco }}
+            </li>
+            <li>
+              <ror-icon name="check" [size]="16" />
+              {{ 'account.benefits.three' | transloco }}
+            </li>
+          </ul>
+        </aside>
+      </div>
+    }
+  </div>
+</section>

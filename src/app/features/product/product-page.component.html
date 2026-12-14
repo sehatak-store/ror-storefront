@@ -1,0 +1,129 @@
+@if (facade.loading()) {
+  <section class="product section" aria-busy="true">
+    <div class="container product__loading">
+      <div class="product__skeleton product__skeleton--media"></div>
+      <div class="product__skeleton product__skeleton--body"></div>
+    </div>
+  </section>
+} @else if (facade.notFound()) {
+  <ror-state-page
+    [eyebrow]="'layout.notFound.eyebrow' | transloco"
+    [title]="'product.notFound.title' | transloco"
+    [body]="'product.notFound.body' | transloco"
+    [primaryLabel]="'core.actions.shopBeans' | transloco"
+    [primaryLink]="shopLink()"
+    [secondaryLabel]="'core.actions.backHome' | transloco"
+    [secondaryLink]="homeLink()"
+    icon="bean"
+  />
+} @else if (facade.product(); as product) {
+  <section class="product section">
+    <div class="container">
+      <a class="product__back" [routerLink]="shopLink()">
+        <ror-icon class="icon-arrow" name="arrow" [size]="16" />
+        {{ 'product.back' | transloco }}
+      </a>
+
+      <div class="product__layout">
+        <div class="product__media">
+          <img [ngSrc]="product.image" width="720" height="800" [alt]="product.name" priority />
+          <span class="product__score">{{ product.score }} SCA</span>
+        </div>
+
+        <div class="product__details">
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            {{ product.origin }} · {{ product.process }}
+          </p>
+          <h1 class="product__title">{{ product.name }}</h1>
+          <p class="product__notes">{{ product.notes }}</p>
+          <p class="product__description">{{ product.description }}</p>
+
+          <dl class="product__meta">
+            <div>
+              <dt>{{ 'product.origin' | transloco }}</dt>
+              <dd>{{ product.origin }}</dd>
+            </div>
+            <div>
+              <dt>{{ 'product.process' | transloco }}</dt>
+              <dd>{{ product.process }}</dd>
+            </div>
+            <div>
+              <dt>{{ 'product.roast' | transloco }}</dt>
+              <dd>{{ product.roast }}</dd>
+            </div>
+            <div>
+              <dt>{{ 'product.score' | transloco }}</dt>
+              <dd>{{ product.score }}</dd>
+            </div>
+          </dl>
+
+          <div class="product__option">
+            <span class="product__label">{{ 'product.size' | transloco }}</span>
+            <div class="product__sizes" role="group" [attr.aria-label]="'product.size' | transloco">
+              @for (variant of product.variants; track variant.size) {
+                <button
+                  type="button"
+                  class="product__size"
+                  [class.is-active]="facade.size() === variant.size"
+                  [attr.aria-pressed]="facade.size() === variant.size"
+                  (click)="setSize(variant.size)"
+                >
+                  <span>{{ variant.size }}</span>
+                  <small>{{ money(variant.priceEgp) }}</small>
+                </button>
+              }
+            </div>
+          </div>
+
+          <div class="product__option">
+            <label class="product__label" for="grind-select">{{
+              'product.grind' | transloco
+            }}</label>
+            <p-select
+              inputId="grind-select"
+              styleClass="product__grind"
+              [options]="grindOptions()"
+              optionLabel="label"
+              optionValue="value"
+              [ngModel]="facade.grind()"
+              (onChange)="onGrind($event.value)"
+              [ariaLabel]="'product.grind' | transloco"
+            />
+          </div>
+
+          <div class="product__buy">
+            <span class="product__price">{{ money(facade.priceEgp()) }}</span>
+            <button class="btn btn--primary" type="button" (click)="facade.add()">
+              <ror-icon name="cart" [size]="18" />
+              {{ 'product.addToCart' | transloco }}
+            </button>
+          </div>
+
+          @if (facade.added()) {
+            <p class="product__added" role="status">
+              <ror-icon name="check" [size]="16" />
+              {{ 'product.added' | transloco }} — {{ 'product.addedHint' | transloco }}
+            </p>
+          }
+
+          <p class="product__shipping">
+            <ror-icon name="truck" [size]="17" />
+            {{ 'product.shipping' | transloco }}
+          </p>
+        </div>
+      </div>
+
+      <div class="product__bottom">
+        <section class="product__panel surface">
+          <h2>{{ 'product.brew.title' | transloco }}</h2>
+          <p>{{ 'product.brew.body' | transloco }}</p>
+        </section>
+        <section class="product__panel surface">
+          <h2>{{ 'product.detailsTitle' | transloco }}</h2>
+          <p>{{ 'product.notesTitle' | transloco }}: {{ product.notes }}</p>
+        </section>
+      </div>
+    </div>
+  </section>
+}

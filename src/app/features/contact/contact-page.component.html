@@ -1,0 +1,125 @@
+<ror-page-hero
+  [eyebrow]="'content.contact.hero.eyebrow' | transloco"
+  [title]="'content.contact.hero.title' | transloco"
+  [body]="'content.contact.hero.body' | transloco"
+/>
+
+<section class="contact section">
+  <div class="container contact__layout">
+    <aside class="contact__channels">
+      <h2>{{ 'content.contact.channels.title' | transloco }}</h2>
+
+      <a class="channel" [href]="config.site.contact.phoneHref">
+        <span class="channel__icon"><ror-icon name="phone" [size]="18" /></span>
+        <span class="channel__body">
+          <strong>{{ 'content.contact.channels.phone' | transloco }}</strong>
+          <span dir="ltr">{{ config.site.contact.phoneDisplay }}</span>
+        </span>
+      </a>
+
+      <a class="channel" [href]="config.site.contact.whatsappHref" target="_blank" rel="noopener">
+        <span class="channel__icon"><ror-icon name="whatsapp" [size]="18" /></span>
+        <span class="channel__body">
+          <strong>{{ 'content.contact.channels.whatsapp' | transloco }}</strong>
+          <span>{{ config.site.contact.phoneDisplay }}</span>
+        </span>
+      </a>
+
+      <a class="channel" [href]="'mailto:' + config.site.contact.email">
+        <span class="channel__icon"><ror-icon name="mail" [size]="18" /></span>
+        <span class="channel__body">
+          <strong>{{ 'content.contact.channels.email' | transloco }}</strong>
+          <span dir="ltr">{{ config.site.contact.email }}</span>
+        </span>
+      </a>
+
+      <div class="channel">
+        <span class="channel__icon"><ror-icon name="pin" [size]="18" /></span>
+        <span class="channel__body">
+          <strong>{{ 'content.contact.channels.visit' | transloco }}</strong>
+          <span>{{ address() }}</span>
+        </span>
+      </div>
+
+      <div class="channel">
+        <span class="channel__icon"><ror-icon name="clock" [size]="18" /></span>
+        <span class="channel__body">
+          <strong>{{ 'content.contact.channels.hours' | transloco }}</strong>
+          <span>{{ hours() }}</span>
+        </span>
+      </div>
+    </aside>
+
+    @if (inquiry.reference(); as reference) {
+      <div class="contact__success surface">
+        <span class="contact__success-icon"><ror-icon name="check" [size]="28" /></span>
+        <h2>{{ 'content.contact.success.title' | transloco }}</h2>
+        <p>{{ 'content.contact.success.body' | transloco: { reference } }}</p>
+        <button class="btn btn--outline" type="button" (click)="inquiry.reset()">
+          {{ 'content.contact.success.again' | transloco }}
+        </button>
+      </div>
+    } @else {
+      <form class="contact__form surface" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <h2>{{ 'content.contact.form.title' | transloco }}</h2>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>{{ 'content.contact.form.name' | transloco }}</span>
+            <input type="text" formControlName="name" autocomplete="name" />
+          </label>
+
+          <label class="field">
+            <span>{{ 'content.contact.form.email' | transloco }}</span>
+            <input type="email" formControlName="email" autocomplete="email" dir="ltr" />
+          </label>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>{{ 'content.contact.form.phone' | transloco }}</span>
+            <input type="tel" formControlName="phone" autocomplete="tel" dir="ltr" />
+          </label>
+
+          <label class="field" for="contact-topic">
+            <span>{{ 'content.contact.form.topic' | transloco }}</span>
+            <p-select
+              inputId="contact-topic"
+              styleClass="field__select"
+              [options]="topicOptions()"
+              optionLabel="label"
+              optionValue="value"
+              formControlName="topic"
+              [ariaLabel]="'content.contact.form.topic' | transloco"
+            />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>{{ 'content.contact.form.message' | transloco }}</span>
+          <textarea formControlName="message" rows="5"></textarea>
+        </label>
+
+        @if (form.touched && form.invalid) {
+          <p class="contact__error">{{ 'content.contact.errors.required' | transloco }}</p>
+        }
+        @if (inquiry.error()) {
+          <p class="contact__error" role="alert">
+            {{ 'content.contact.errors.failed' | transloco }}
+          </p>
+        }
+
+        <button
+          class="btn btn--primary contact__submit"
+          type="submit"
+          [disabled]="inquiry.sending()"
+        >
+          {{
+            (inquiry.sending() ? 'content.contact.form.sending' : 'content.contact.form.submit')
+              | transloco
+          }}
+        </button>
+      </form>
+    }
+  </div>
+</section>

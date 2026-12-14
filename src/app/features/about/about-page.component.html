@@ -1,0 +1,69 @@
+<ror-page-hero
+  [eyebrow]="'content.about.hero.eyebrow' | transloco"
+  [title]="'content.about.hero.title' | transloco"
+  [body]="'content.about.hero.body' | transloco"
+/>
+
+<section class="about section">
+  <div class="container">
+    <div class="about__story">
+      <div class="about__media">
+        <img
+          ngSrc="/assets/mock/hero/hero-pour.jpg"
+          width="880"
+          height="1040"
+          [alt]="'content.about.hero.title' | transloco"
+          priority
+        />
+        <span class="about__mark" aria-hidden="true">
+          <ror-icon name="bean" [size]="22" />
+          ROR
+        </span>
+      </div>
+
+      <div class="about__copy">
+        <h2>{{ 'content.about.storyTitle' | transloco }}</h2>
+        <p>{{ 'content.about.story.one' | transloco }}</p>
+        <p>{{ 'content.about.story.two' | transloco }}</p>
+        <p>{{ 'content.about.story.three' | transloco }}</p>
+      </div>
+    </div>
+
+    <section class="about__values">
+      <h2>{{ 'content.about.valuesTitle' | transloco }}</h2>
+      <div class="about__values-grid">
+        <article class="about__value surface">
+          <span class="about__value-icon"><ror-icon name="spark" [size]="20" /></span>
+          <h3>{{ 'content.about.values.fresh.title' | transloco }}</h3>
+          <p>{{ 'content.about.values.fresh.body' | transloco }}</p>
+        </article>
+        <article class="about__value surface">
+          <span class="about__value-icon"><ror-icon name="globe" [size]="20" /></span>
+          <h3>{{ 'content.about.values.origin.title' | transloco }}</h3>
+          <p>{{ 'content.about.values.origin.body' | transloco }}</p>
+        </article>
+        <article class="about__value surface">
+          <span class="about__value-icon"><ror-icon name="user" [size]="20" /></span>
+          <h3>{{ 'content.about.values.people.title' | transloco }}</h3>
+          <p>{{ 'content.about.values.people.body' | transloco }}</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="about__cta surface">
+      <div>
+        <h2>{{ 'content.about.cta' | transloco }}</h2>
+        <p>{{ 'content.about.hero.body' | transloco }}</p>
+      </div>
+      <div class="about__cta-actions">
+        <a class="btn btn--primary" [routerLink]="contactLink()">
+          {{ 'content.faq.contact' | transloco }}
+          <ror-icon class="icon-arrow" name="arrow" [size]="17" />
+        </a>
+        <a class="btn btn--outline" [routerLink]="shopLink()">
+          {{ 'core.actions.shopBeans' | transloco }}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

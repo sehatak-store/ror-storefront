@@ -1,0 +1,40 @@
+{
+  "seo": {
+    "title": "Your Cart | ROR Specialty Coffee",
+    "description": "Review your ROR coffee order, adjust bag sizes and quantities, and continue to a secure cash-on-delivery checkout."
+  },
+  "title": "Your cart",
+  "lede": "Bags are roasted after you order. You can still change quantities or remove a line.",
+  "empty": {
+    "title": "Your cart is waiting",
+    "body": "Start with this week’s best seller, or build a box of four origins and save 15%.",
+    "cta": "Shop the beans",
+    "boxCta": "Build your box"
+  },
+  "line": {
+    "size": "Size",
+    "grind": "Grind",
+    "qty": "Quantity",
+    "remove": "Remove {{name}}",
+    "each": "{{price}} each"
+  },
+  "grindOptions": {
+    "whole": "Whole bean",
+    "espresso": "Espresso",
+    "filter": "Filter",
+    "moka": "Moka / Turkish"
+  },
+  "summary": {
+    "title": "Order summary",
+    "subtotal": "Subtotal",
+    "discount": "Bundle saving",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "freeGap": "Add {{amount}} more for free shipping.",
+    "freeReached": "Free nationwide shipping unlocked.",
+    "shippingNote": "Cash on delivery · 2–5 working days · roast date on every bag"
+  },
+  "checkout": "Continue to checkout",
+  "continue": "Keep shopping"
+}

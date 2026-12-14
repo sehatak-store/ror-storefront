@@ -1,0 +1,28 @@
+{
+  "seo": {
+    "title": "Boxes café et coffrets cadeaux | ROR Égypte",
+    "description": "Les boxes ROR : quatre origines, favoris espresso, sélections filtre et coffrets cadeaux. Torréfiées chaque semaine au Caire et livrées partout en Égypte."
+  },
+  "hero": {
+    "eyebrow": "Sélectionnées par nos torréfacteurs",
+    "title": "Une box pour chaque matin.",
+    "body": "Quatre coffrets prêts à partir, torréfiés ensemble pour être à leur meilleur au même moment. Sans abonnement."
+  },
+  "badge": {
+    "bestSeller": "Meilleure vente",
+    "new": "Nouvelle récolte",
+    "limited": "Lot limité"
+  },
+  "card": {
+    "items": "{{count}} cafés",
+    "save": "Économisez {{amount}}",
+    "cta": "Ajouter la box",
+    "added": "Box ajoutée",
+    "view": "Voir le contenu"
+  },
+  "inside": "Dans la box",
+  "empty": {
+    "title": "Les boxes se reposent",
+    "body": "La prochaine fournée arrive dimanche. En attendant, découvrez les cafés."
+  }
+}
