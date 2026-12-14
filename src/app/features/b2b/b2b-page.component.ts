@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { ReactiveFormsModule, FormBuilder, Validators } from '@angular/forms';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
+import { SelectComponent } from '@shared/ui/select/select.component';
 import { environment } from '@env/environment';
 import { LanguageService } from '@core/i18n/language.service';
 import { SeoService } from '@core/seo/seo.service';
@@ -15,7 +15,7 @@ const VOLUMES = ['small', 'medium', 'large'] as const;
   selector: 'ror-b2b-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [InquiryFacade],
-  imports: [ReactiveFormsModule, TranslocoPipe, Select, IconComponent, PageHeroComponent],
+  imports: [ReactiveFormsModule, TranslocoPipe, SelectComponent, IconComponent, PageHeroComponent],
   templateUrl: './b2b-page.component.html',
   styleUrl: './b2b-page.component.scss',
 })

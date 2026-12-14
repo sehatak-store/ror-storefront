@@ -20,14 +20,11 @@
 
       <div class="shop__sort">
         <span>{{ 'shop.filters.sortLabel' | transloco }}</span>
-        <p-select
-          styleClass="shop__select"
-          size="small"
+        <ror-select
+          class="shop__select"
           [options]="sortOptions()"
-          optionLabel="label"
-          optionValue="value"
           [ngModel]="facade.sort()"
-          (onChange)="onSort($event.value)"
+          (valueChange)="onSort($event)"
           [ariaLabel]="'shop.filters.sortLabel' | transloco"
         />
       </div>

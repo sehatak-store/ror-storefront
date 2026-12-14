@@ -2,10 +2,8 @@ import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { computed, inject, Injectable, PLATFORM_ID, signal } from '@angular/core';
 import { Router } from '@angular/router';
 import { TranslocoService } from '@jsverse/transloco';
-import { PrimeNG } from 'primeng/config';
 import { firstValueFrom, forkJoin, tap } from 'rxjs';
 import { CookieService } from '../platform/cookie.service';
-import { PRIME_TRANSLATIONS } from '../design/prime-locale';
 import {
   DEFAULT_LANG,
   isLang,
@@ -23,7 +21,6 @@ import {
 @Injectable({ providedIn: 'root' })
 export class LanguageService {
   readonly #transloco = inject(TranslocoService);
-  readonly #prime = inject(PrimeNG);
   readonly #router = inject(Router);
   readonly #cookie = inject(CookieService);
   readonly #doc = inject(DOCUMENT);
@@ -40,7 +37,7 @@ export class LanguageService {
   /** Cookie preference, validated; used for `/` redirects and first paint. */
   readonly preferredLang: Lang = this.#readPreferred();
 
-  /** Apply a locale, sync <html lang/dir>, PrimeNG strings and lazy scopes. */
+  /** Apply a locale, sync <html lang/dir> and load its lazy scopes. */
   async use(lang: Lang, scopes: readonly string[] = ['core', 'layout']): Promise<void> {
     const safeLang = isLang(lang) ? lang : DEFAULT_LANG;
 
@@ -50,7 +47,6 @@ export class LanguageService {
     }
 
     this.#applyDocument(safeLang);
-    this.#prime.setTranslation(PRIME_TRANSLATIONS[safeLang]);
 
     if (isPlatformBrowser(this.#platformId)) {
       this.#cookie.set(LANGUAGE_COOKIE, safeLang, LANGUAGE_COOKIE_MAX_AGE);

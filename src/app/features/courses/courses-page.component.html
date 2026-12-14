@@ -69,12 +69,10 @@
           <div class="booking__grid">
             <label class="field" for="course-select">
               <span>{{ 'content.courses.form.course' | transloco }}</span>
-              <p-select
+              <ror-select
                 inputId="course-select"
-                styleClass="field__select"
+                class="field__select"
                 [options]="courseOptions()"
-                optionLabel="label"
-                optionValue="value"
                 formControlName="course"
                 [ariaLabel]="'content.courses.book' | transloco"
               />

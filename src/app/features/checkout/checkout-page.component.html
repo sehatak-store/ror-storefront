@@ -77,12 +77,10 @@
 
               <label class="field" for="governorate">
                 <span>{{ 'checkout.form.governorate' | transloco }}</span>
-                <p-select
+                <ror-select
                   inputId="governorate"
-                  styleClass="field__select"
+                  class="field__select"
                   [options]="governorates()"
-                  optionLabel="label"
-                  optionValue="value"
                   formControlName="governorate"
                   [ariaLabel]="'checkout.form.governorate' | transloco"
                 />

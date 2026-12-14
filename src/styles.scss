@@ -5,40 +5,20 @@
 @use './styles/motion';
 @use './styles/a11y';
 
-/* PrimeNG bridge: keep vendor surfaces on the ROR palette even before the
-   generated theme variables are injected (prevents a white flash on SSR). */
-.p-select,
-.p-select-label,
-.p-select-overlay,
-.p-drawer,
-.p-drawer-header,
-.p-drawer-content {
-  font-family: var(--font-body);
+/* Scroll lock while the mobile menu panel is open (class set on <html>). */
+html.ror-menu-open {
+  overflow: hidden;
 }
 
-.p-drawer {
-  background: var(--card);
-  border-color: var(--line);
-  color: var(--paper);
-}
-
-.p-drawer-header {
-  border-block-end: 1px solid var(--line-soft);
-}
-
-.p-select-overlay {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
-}
-
-/* PrimeNG renders icon-only buttons with fixed widths; keep our header tidy. */
 .ror-lang-select {
   inline-size: 8.6rem;
 }
 
-.ror-lang-select .p-select-label {
-  font-size: 0.82rem;
-  padding-block: 0.45rem;
+@keyframes ror-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }

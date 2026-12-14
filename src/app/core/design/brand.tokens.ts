@@ -1,4 +1,4 @@
-/** Brand palette — mirrored in src/styles/_tokens.scss and fed into the PrimeNG preset. */
+/** Brand palette — mirrored in src/styles/_tokens.scss and typed for TS consumers. */
 export const BRAND = {
   bg: '#050B16',
   bgDeep: '#030710',

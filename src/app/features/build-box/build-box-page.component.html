@@ -78,14 +78,12 @@
           <label class="builder__label" for="builder-grind">
             {{ 'buildBox.steps.grind' | transloco }}
           </label>
-          <p-select
+          <ror-select
             inputId="builder-grind"
-            styleClass="builder__grind"
+            class="builder__grind"
             [options]="grindOptions()"
-            optionLabel="label"
-            optionValue="value"
             [ngModel]="facade.grind()"
-            (onChange)="onGrind($event.value)"
+            (valueChange)="onGrind($event)"
             [ariaLabel]="'buildBox.grindLabel' | transloco"
           />
         </div>

@@ -1,7 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Accordion, AccordionContent, AccordionHeader, AccordionPanel } from 'primeng/accordion';
 import { environment } from '@env/environment';
 import { LanguageService } from '@core/i18n/language.service';
 import { SeoService } from '@core/seo/seo.service';
@@ -22,10 +21,6 @@ const FAQ_COUNT = 6;
   imports: [
     RouterLink,
     TranslocoPipe,
-    Accordion,
-    AccordionPanel,
-    AccordionHeader,
-    AccordionContent,
     IconComponent,
     PageHeroComponent,
   ],
@@ -37,7 +32,6 @@ export class FaqPageComponent {
   readonly #seo = inject(SeoService);
   readonly #transloco = inject(TranslocoService);
 
-  protected readonly openPanels = ['0'];
   protected readonly contactLink = computed(() => `/${this.#language.activeLang()}/contact`);
   protected readonly shopLink = computed(() => `/${this.#language.activeLang()}/shop`);
 

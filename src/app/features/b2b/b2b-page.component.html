@@ -67,12 +67,10 @@
 
         <label class="field" for="b2b-volume">
           <span>{{ 'content.b2b.form.volume' | transloco }}</span>
-          <p-select
+          <ror-select
             inputId="b2b-volume"
-            styleClass="field__select"
+            class="field__select"
             [options]="volumeOptions()"
-            optionLabel="label"
-            optionValue="value"
             formControlName="volume"
             [ariaLabel]="'content.b2b.form.volume' | transloco"
           />

@@ -8,7 +8,6 @@
 # Environment & secrets
 .env
 .env.local
-/src/environments/prime-license.generated.ts
 
 # Editors / OS
 .DS_Store

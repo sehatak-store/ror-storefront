@@ -3,7 +3,7 @@ import { NgOptimizedImage } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
+import { SelectComponent } from '@shared/ui/select/select.component';
 import type { BeanSize, Product } from '@core/api/catalog.models';
 import type { Grind } from '@core/api/commerce.models';
 import { environment } from '@env/environment';
@@ -26,7 +26,7 @@ const GRINDS: readonly Grind[] = ['whole', 'espresso', 'filter', 'moka'];
     FormsModule,
     RouterLink,
     TranslocoPipe,
-    Select,
+    SelectComponent,
     IconComponent,
     PageHeroComponent,
   ],

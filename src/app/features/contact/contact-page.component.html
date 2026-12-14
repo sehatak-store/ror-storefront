@@ -83,12 +83,10 @@
 
           <label class="field" for="contact-topic">
             <span>{{ 'content.contact.form.topic' | transloco }}</span>
-            <p-select
+            <ror-select
               inputId="contact-topic"
-              styleClass="field__select"
+              class="field__select"
               [options]="topicOptions()"
-              optionLabel="label"
-              optionValue="value"
               formControlName="topic"
               [ariaLabel]="'content.contact.form.topic' | transloco"
             />

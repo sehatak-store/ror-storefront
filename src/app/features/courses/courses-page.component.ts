@@ -9,7 +9,7 @@ import {
 import type { ElementRef } from '@angular/core';
 import { ReactiveFormsModule, FormBuilder, Validators } from '@angular/forms';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
+import { SelectComponent } from '@shared/ui/select/select.component';
 import type { Course } from '@core/api/catalog.models';
 import { environment } from '@env/environment';
 import { FormatService } from '@core/i18n/format.service';
@@ -24,7 +24,7 @@ import { CoursesFacade } from './courses.facade';
   selector: 'ror-courses-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [CoursesFacade, InquiryFacade],
-  imports: [ReactiveFormsModule, TranslocoPipe, Select, IconComponent, PageHeroComponent],
+  imports: [ReactiveFormsModule, TranslocoPipe, SelectComponent, IconComponent, PageHeroComponent],
   templateUrl: './courses-page.component.html',
   styleUrl: './courses-page.component.scss',
 })

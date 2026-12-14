@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { ReactiveFormsModule, FormBuilder, Validators } from '@angular/forms';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
+import { SelectComponent } from '@shared/ui/select/select.component';
 import { environment } from '@env/environment';
 import { ConfigService } from '@core/config/config.service';
 import { LanguageService } from '@core/i18n/language.service';
@@ -16,7 +16,7 @@ const TOPICS = ['order', 'wholesale', 'courses', 'other'] as const;
   selector: 'ror-contact-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [InquiryFacade],
-  imports: [ReactiveFormsModule, TranslocoPipe, Select, IconComponent, PageHeroComponent],
+  imports: [ReactiveFormsModule, TranslocoPipe, SelectComponent, IconComponent, PageHeroComponent],
   templateUrl: './contact-page.component.html',
   styleUrl: './contact-page.component.scss',
 })

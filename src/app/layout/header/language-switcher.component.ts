@@ -1,29 +1,21 @@
 import { ChangeDetectionStrategy, Component, inject, output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { TranslocoPipe } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
 import { LanguageService } from '@core/i18n/language.service';
 import { isLang, LANGUAGES, type Lang } from '@core/i18n/languages';
+import { SelectComponent, type SelectOption } from '@shared/ui/select/select.component';
 
-interface LanguageOption {
-  readonly code: Lang;
-  readonly label: string;
-}
-
-/** PrimeNG Select wired to the URL-based locale; labels stay in their own language. */
+/** Language picker wired to the URL-based locale; labels stay in their own language. */
 @Component({
   selector: 'ror-language-switcher',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, Select, TranslocoPipe],
+  imports: [FormsModule, SelectComponent, TranslocoPipe],
   template: `
-    <p-select
-      styleClass="ror-lang-select"
-      size="small"
+    <ror-select
+      class="ror-lang-select"
       [options]="options"
-      optionLabel="label"
-      optionValue="code"
       [ngModel]="language.activeLang()"
-      (onChange)="onSelect($event.value)"
+      (valueChange)="onSelect($event)"
       [ariaLabel]="'core.a11y.language' | transloco"
     />
   `,
@@ -38,16 +30,15 @@ export class LanguageSwitcherComponent {
   readonly changed = output<Lang>();
 
   protected readonly language = inject(LanguageService);
-  protected readonly options: LanguageOption[] = LANGUAGES.map((item) => ({
-    code: item.code,
+  protected readonly options: SelectOption[] = LANGUAGES.map((item) => ({
+    value: item.code,
     label: item.label,
   }));
 
-  protected onSelect(value: unknown): void {
-    const next = typeof value === 'string' ? value : null;
-    if (isLang(next) && next !== this.language.activeLang()) {
-      this.language.switchTo(next);
-      this.changed.emit(next);
+  protected onSelect(value: string): void {
+    if (isLang(value) && value !== this.language.activeLang()) {
+      this.language.switchTo(value);
+      this.changed.emit(value);
     }
   }
 }

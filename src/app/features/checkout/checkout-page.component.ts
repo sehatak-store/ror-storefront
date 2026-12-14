@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@a
 import { ReactiveFormsModule, FormBuilder, Validators } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
+import { SelectComponent } from '@shared/ui/select/select.component';
 import type { Governorate } from '@core/api/commerce.models';
 import { CartService } from '@core/cart/cart.service';
 import { FormatService } from '@core/i18n/format.service';
@@ -32,7 +32,7 @@ const GOVERNORATES: readonly Governorate[] = [
     ReactiveFormsModule,
     RouterLink,
     TranslocoPipe,
-    Select,
+    SelectComponent,
     IconComponent,
     PageHeroComponent,
   ],

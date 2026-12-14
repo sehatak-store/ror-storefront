@@ -42,7 +42,7 @@
           #burger
           class="site-header__burger"
           type="button"
-          (click)="menuOpen.set(true)"
+          (click)="openMenu()"
           [attr.aria-label]="'core.a11y.openMenu' | transloco"
           [attr.aria-expanded]="menuOpen()"
           aria-controls="ror-mobile-menu"
@@ -54,20 +54,18 @@
   </div>
 </header>
 
-<p-drawer
-  [visible]="menuOpen()"
-  (visibleChange)="onDrawerVisibility($event)"
-  [position]="menuPosition()"
-  styleClass="ror-menu-drawer"
-  [showCloseIcon]="false"
-  [modal]="true"
-  [blockScroll]="true"
-  [dismissible]="true"
-  [pt]="drawerPt"
-  ariaCloseLabel="{{ 'core.a11y.closeMenu' | transloco }}"
-  (onShow)="onDrawerShown()"
->
-  <div #menuPanel id="ror-mobile-menu">
-    <ror-mobile-menu (closed)="onMenuClosed($event)" />
+@if (menuOpen()) {
+  <div class="site-menu">
+    <div class="site-menu__scrim" (click)="closeMenu('dismiss')" aria-hidden="true"></div>
+    <div
+      #menuPanel
+      id="ror-mobile-menu"
+      class="site-menu__panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="ror-menu-title"
+    >
+      <ror-mobile-menu (closed)="onMenuClosed($event)" />
+    </div>
   </div>
-</p-drawer>
+}

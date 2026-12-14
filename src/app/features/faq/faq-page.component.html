@@ -7,16 +7,17 @@
 <section class="faq section">
   <div class="container faq__layout">
     <div class="faq__main">
-      <p-accordion [value]="openPanels" [multiple]="true" styleClass="faq__accordion">
+      <div class="faq__list">
         @for (item of items(); track item.id) {
-          <p-accordion-panel [value]="item.id">
-            <p-accordion-header>{{ item.question }}</p-accordion-header>
-            <p-accordion-content>
-              <p>{{ item.answer }}</p>
-            </p-accordion-content>
-          </p-accordion-panel>
+          <details class="faq__item" [open]="item.id === '0'">
+            <summary class="faq__question">
+              <span>{{ item.question }}</span>
+              <ror-icon class="faq__chevron" name="plus" [size]="16" />
+            </summary>
+            <div class="faq__answer"><p>{{ item.answer }}</p></div>
+          </details>
         }
-      </p-accordion>
+      </div>
     </div>
 
     <aside class="faq__aside surface">

@@ -163,3 +163,44 @@
     display: none;
   }
 }
+
+/* Slide-in menu panel (replaces the vendor drawer). Logical insets keep it on
+   the reading-end side in both directions. */
+.site-menu {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-header);
+}
+
+.site-menu__scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 7, 16, 0.72);
+  backdrop-filter: blur(3px);
+  animation: ror-fade-in var(--dur) var(--ease) both;
+}
+
+.site-menu__panel {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  inline-size: min(21rem, 88vw);
+  background: var(--card);
+  border-inline-start: 1px solid var(--line);
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.9);
+  overflow-y: auto;
+  animation: ror-slide-in var(--dur) var(--ease) both;
+}
+
+@keyframes ror-slide-in {
+  from {
+    transform: translate3d(var(--slide-from, 100%), 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+:host-context([dir='rtl']) .site-menu__panel {
+  --slide-from: -100%;
+}

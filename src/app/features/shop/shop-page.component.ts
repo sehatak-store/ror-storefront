@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@a
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute } from '@angular/router';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
-import { Select } from 'primeng/select';
+import { SelectComponent } from '@shared/ui/select/select.component';
 import type { ProductSort } from '@core/api/catalog.models';
 import { environment } from '@env/environment';
 import { LanguageService } from '@core/i18n/language.service';
@@ -21,7 +21,7 @@ const SORTS: readonly ProductSort[] = ['featured', 'price-asc', 'price-desc', 's
   imports: [
     FormsModule,
     TranslocoPipe,
-    Select,
+    SelectComponent,
     IconComponent,
     PageHeroComponent,
     ProductCardComponent,

@@ -5,39 +5,72 @@
   align-items: start;
 }
 
-.faq__accordion {
-  display: block;
+.faq__list {
+  display: grid;
+  gap: 0.65rem;
 }
 
-:host ::ng-deep .faq__accordion .p-accordionpanel {
-  margin-block-end: 0.65rem;
+/* Native <details> accordion: open/close is the platform's, the look is ours. */
+.faq__item {
   overflow: hidden;
   border: 1px solid var(--line-soft);
   border-radius: 18px;
   background: rgba(10, 24, 48, 0.45);
+  transition: border-color var(--dur-fast) var(--ease);
 }
 
-:host ::ng-deep .faq__accordion .p-accordionheader {
+.faq__item[open] {
+  border-color: var(--coral-line);
+}
+
+.faq__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   padding: 1rem 1.15rem;
   color: var(--paper);
   font-size: 0.95rem;
   font-weight: 500;
-  text-align: start;
+  cursor: pointer;
+  list-style: none;
 }
 
-:host ::ng-deep .faq__accordion .p-accordionheader:hover {
+.faq__question::-webkit-details-marker {
+  display: none;
+}
+
+.faq__question:hover {
   background: var(--coral-soft);
 }
 
-:host ::ng-deep .faq__accordion .p-accordioncontent-content {
+.faq__chevron {
+  flex: none;
+  color: var(--coral);
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+.faq__item[open] .faq__chevron {
+  transform: rotate(45deg);
+}
+
+.faq__answer {
   padding: 0 1.15rem 1.1rem;
   color: var(--mist);
   font-size: 0.9rem;
   line-height: 1.75;
+  animation: faq-reveal var(--dur) var(--ease) both;
 }
 
-:host ::ng-deep .faq__accordion .p-accordionheader-toggle-icon {
-  color: var(--coral);
+@keyframes faq-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .faq__aside {

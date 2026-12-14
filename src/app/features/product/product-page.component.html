@@ -80,14 +80,12 @@
             <label class="product__label" for="grind-select">{{
               'product.grind' | transloco
             }}</label>
-            <p-select
+            <ror-select
               inputId="grind-select"
-              styleClass="product__grind"
+              class="product__grind"
               [options]="grindOptions()"
-              optionLabel="label"
-              optionValue="value"
               [ngModel]="facade.grind()"
-              (onChange)="onGrind($event.value)"
+              (valueChange)="onGrind($event)"
               [ariaLabel]="'product.grind' | transloco"
             />
           </div>
