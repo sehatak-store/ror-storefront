@@ -22,7 +22,7 @@
       "process": { "ar": "طبيعي", "en": "Natural", "fr": "Nature" },
       "roast": { "ar": "متوسط", "en": "Medium", "fr": "Moyenne" },
       "score": 84,
-      "image": "/assets/mock/hero/beans.jpg",
+      "image": "/assets/mock/hero/beans-768.webp",
       "badge": "bestSeller",
       "variants": [
         { "size": "250g", "priceEgp": 320 },
@@ -52,7 +52,7 @@
       "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
       "roast": { "ar": "فاتح", "en": "Light", "fr": "Claire" },
       "score": 86,
-      "image": "/assets/mock/hero/hero-pour.jpg",
+      "image": "/assets/mock/hero/hero-pour-768.webp",
       "badge": "new",
       "variants": [
         { "size": "250g", "priceEgp": 360 },
@@ -82,7 +82,7 @@
       "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
       "roast": { "ar": "متوسط", "en": "Medium", "fr": "Moyenne" },
       "score": 85,
-      "image": "/assets/mock/hero/cup-dark.jpg",
+      "image": "/assets/mock/hero/cup-dark.webp",
       "variants": [
         { "size": "250g", "priceEgp": 340 },
         { "size": "500g", "priceEgp": 600 },
@@ -107,7 +107,7 @@
       "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
       "roast": { "ar": "فاتح", "en": "Light", "fr": "Claire" },
       "score": 87,
-      "image": "/assets/mock/hero/hero-pour.jpg",
+      "image": "/assets/mock/hero/hero-pour-768.webp",
       "badge": "limited",
       "variants": [
         { "size": "250g", "priceEgp": 380 },
@@ -137,7 +137,7 @@
       "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
       "roast": { "ar": "متوسط داكن", "en": "Medium-dark", "fr": "Moyenne foncée" },
       "score": 84,
-      "image": "/assets/mock/hero/beans.jpg",
+      "image": "/assets/mock/hero/beans-768.webp",
       "variants": [
         { "size": "250g", "priceEgp": 330 },
         { "size": "500g", "priceEgp": 580 },
@@ -166,7 +166,7 @@
       "process": { "ar": "رطب", "en": "Wet-hulled", "fr": "Humide" },
       "roast": { "ar": "داكن", "en": "Dark", "fr": "Foncée" },
       "score": 83,
-      "image": "/assets/mock/hero/cup-dark.jpg",
+      "image": "/assets/mock/hero/cup-dark.webp",
       "variants": [
         { "size": "250g", "priceEgp": 310 },
         { "size": "500g", "priceEgp": 550 },
@@ -195,7 +195,7 @@
       "process": { "ar": "عسلي", "en": "Honey", "fr": "Honey" },
       "roast": { "ar": "متوسط", "en": "Medium", "fr": "Moyenne" },
       "score": 86,
-      "image": "/assets/mock/hero/hero-pour.jpg",
+      "image": "/assets/mock/hero/hero-pour-768.webp",
       "variants": [
         { "size": "250g", "priceEgp": 370 },
         { "size": "500g", "priceEgp": 660 },
@@ -224,7 +224,7 @@
       "process": { "ar": "مغسول", "en": "Washed", "fr": "Lavé" },
       "roast": { "ar": "فاتح", "en": "Light", "fr": "Claire" },
       "score": 85,
-      "image": "/assets/mock/hero/beans.jpg",
+      "image": "/assets/mock/hero/beans-768.webp",
       "variants": [
         { "size": "250g", "priceEgp": 350 },
         { "size": "500g", "priceEgp": 620 },
@@ -242,7 +242,7 @@
         "en": "Four origins, 250g each, with tasting cards for every bag.",
         "fr": "Quatre origines, 250 g chacune, avec fiches de dégustation."
       },
-      "image": "/assets/mock/hero/beans.jpg",
+      "image": "/assets/mock/hero/beans-768.webp",
       "itemSlugs": ["brazil-natural-chocolate", "ethiopia-yirgacheffe", "kenya-nyeri", "costa-rica-tarrazu"],
       "priceEgp": 1200,
       "compareAtEgp": 1430,
@@ -257,7 +257,7 @@
         "en": "Three espresso-friendly coffees plus a dial-in recipe card.",
         "fr": "Trois cafés espresso et une fiche de réglage."
       },
-      "image": "/assets/mock/hero/cup-dark.jpg",
+      "image": "/assets/mock/hero/cup-dark.webp",
       "itemSlugs": ["brazil-natural-chocolate", "colombia-huila", "sumatra-mandheling"],
       "priceEgp": 960,
       "compareAtEgp": 1080
@@ -271,7 +271,7 @@
         "en": "Three washed, light roasts built for V60 and Chemex.",
         "fr": "Trois cafés lavés et clairs pour V60 et Chemex."
       },
-      "image": "/assets/mock/hero/hero-pour.jpg",
+      "image": "/assets/mock/hero/hero-pour-768.webp",
       "itemSlugs": ["ethiopia-yirgacheffe", "kenya-nyeri", "rwanda-gakenke"],
       "priceEgp": 1020,
       "compareAtEgp": 1140
@@ -285,7 +285,7 @@
         "en": "Two curated coffees with an ROR cup and a handwritten card.",
         "fr": "Deux cafés choisis, une tasse ROR et une carte."
       },
-      "image": "/assets/mock/hero/cup-dark.jpg",
+      "image": "/assets/mock/hero/cup-dark.webp",
       "itemSlugs": ["brazil-natural-chocolate", "guatemala-antigua"],
       "priceEgp": 850,
       "compareAtEgp": 980

@@ -90,3 +90,8 @@
     display: none;
   }
 }
+
+/* Off-screen: stop the marquee so it costs nothing while it cannot be seen. */
+.ticker--offscreen .ticker__track {
+  animation-play-state: paused;
+}

@@ -42,6 +42,7 @@
 
 .hero__orb {
   position: relative;
+  inline-size: 100%;
   aspect-ratio: 1 / 1.04;
   overflow: hidden;
   border: 1px solid rgba(255, 107, 74, 0.35);
@@ -156,5 +157,16 @@
 
   .hero__orb {
     aspect-ratio: 1 / 1.08;
+  }
+}
+
+/* Phones: the steam keeps its shape but stops animating. A stroke-dashoffset
+   animation repaints the whole SVG every frame; on a phone that cost buys
+   almost nothing visible. */
+@media (max-width: 900px) {
+  .hero__steam path {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 0.5;
   }
 }

@@ -1,4 +1,14 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
+import {
+  afterNextRender,
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  DestroyRef,
+  ElementRef,
+  inject,
+  signal,
+} from '@angular/core';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 import { ConfigService } from '@core/config/config.service';
 import { LanguageService } from '@core/i18n/language.service';
@@ -21,6 +31,7 @@ interface TickerItem {
     <section
       class="ticker"
       [class.ticker--paused]="paused()"
+      [class.ticker--offscreen]="offscreen()"
       [attr.aria-label]="'home.ticker.aria' | transloco"
     >
       <div class="container ticker__inner">
@@ -60,6 +71,28 @@ export class TickerComponent {
 
   protected readonly copies = [0, 1] as const;
   protected readonly paused = signal(false);
+  /** True while the strip is outside the viewport: its animation is parked. */
+  protected readonly offscreen = signal(false);
+
+  constructor() {
+    const host = inject<ElementRef<HTMLElement>>(ElementRef);
+    const view = inject(DOCUMENT).defaultView;
+    const destroyRef = inject(DestroyRef);
+
+    // An infinite marquee keeps the compositor busy for as long as the page is
+    // open, even when nobody can see it. Park it off-screen.
+    afterNextRender(() => {
+      if (!view || typeof IntersectionObserver === 'undefined') {
+        return;
+      }
+      const observer = new IntersectionObserver(
+        (entries) => this.offscreen.set(!(entries[0]?.isIntersecting ?? true)),
+        { rootMargin: '200px' },
+      );
+      observer.observe(host.nativeElement);
+      destroyRef.onDestroy(() => observer.disconnect());
+    });
+  }
 
   protected readonly items = computed<readonly TickerItem[]>(() => {
     const lang = this.#language.activeLang();

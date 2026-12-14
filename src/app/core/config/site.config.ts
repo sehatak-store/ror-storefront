@@ -157,9 +157,9 @@ export const SITE_CONFIG: SiteConfig = {
       fr: 'Chocolat noir · noisette · caramel',
     },
     priceEgp: 600,
-    image: '/assets/mock/hero/beans.jpg',
+    image: '/assets/mock/hero/beans-768.webp',
   },
-  defaultOgImage: '/assets/mock/hero/hero-pour.jpg',
+  defaultOgImage: '/assets/mock/hero/hero-pour-768.webp',
   policies: [
     { labelKey: 'layout.footer.shipping', path: 'shipping' },
     { labelKey: 'layout.footer.returns', path: 'returns' },

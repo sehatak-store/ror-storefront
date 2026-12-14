@@ -37,7 +37,7 @@ export class BoxesPageComponent {
         title: t('boxes.seo.title'),
         description: t('boxes.seo.description'),
         path: `/${lang}/boxes`,
-        image: '/assets/mock/hero/beans.jpg',
+        image: '/assets/mock/hero/beans-768.webp',
         jsonLd: [
           {
             '@type': 'CollectionPage',

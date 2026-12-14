@@ -66,12 +66,12 @@ describe('SeoService', () => {
       title: 'Build your box — Coffee | ROR',
       description: 'Pick four beans.',
       path: '/fr/build-box',
-      image: '/assets/mock/hero/beans.jpg',
+      image: '/assets/mock/hero/beans-768.webp',
     });
 
     expect(meta('meta[property="og:title"]')).toBe('Build your box — Coffee | ROR');
     expect(meta('meta[property="og:url"]')).toBe(url('/fr/build-box'));
-    expect(meta('meta[property="og:image"]')).toBe(url('/assets/mock/hero/beans.jpg'));
+    expect(meta('meta[property="og:image"]')).toBe(url('/assets/mock/hero/beans-768.webp'));
     expect(meta('meta[property="og:locale"]')).toBe('fr_FR');
     expect(doc.head.querySelectorAll('meta[property="og:locale:alternate"]')).toHaveLength(2);
     expect(meta('meta[name="twitter:card"]')).toBe('summary_large_image');
