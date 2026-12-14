@@ -1,5 +1,7 @@
 import { Injectable, computed, effect, inject, signal } from '@angular/core';
+import { MockCatalogSource } from '@core/api/mock-catalog.source';
 import { ProductsApi } from '@core/api/products.api';
+import { toProduct } from '@core/api/catalog.mapper';
 import type { Product, ProductQuery, ProductSort } from '@core/api/catalog.models';
 import { LanguageService } from '@core/i18n/language.service';
 
@@ -9,6 +11,7 @@ const PAGE_SIZE = 6;
 @Injectable()
 export class ShopFacade {
   readonly #api = inject(ProductsApi);
+  readonly #catalog = inject(MockCatalogSource, { optional: true });
   readonly #language = inject(LanguageService);
 
   readonly products = signal<readonly Product[]>([]);
@@ -25,6 +28,16 @@ export class ShopFacade {
   #debounce?: ReturnType<typeof setTimeout>;
 
   constructor() {
+    // First paint only: if the server shipped the catalogue, show its first
+    // page immediately so hydration finds the same cards the HTML already has.
+    const seed = this.#catalog?.peek();
+    if (seed) {
+      const items = seed.products.map((dto) => toProduct(dto, this.#language.activeLang()));
+      this.products.set(items.slice(0, PAGE_SIZE));
+      this.total.set(items.length);
+      this.loading.set(false);
+    }
+
     effect(() => {
       this.#language.activeLang();
       void this.load();

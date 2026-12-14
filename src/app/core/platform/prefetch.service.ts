@@ -7,7 +7,7 @@ import { environment } from '@env/environment';
 import { LanguageService } from '@core/i18n/language.service';
 
 /** Scopes the bottom-bar destinations need, in the order they are tapped. */
-const WARM_SCOPES = ['shop', 'product', 'boxes', 'cart', 'account'];
+const WARM_SCOPES = ['shop', 'product', 'boxes', 'buildBox', 'cart', 'account'];
 
 /**
  * Delay after the `load` event before warming starts. Anything sooner competes
@@ -82,6 +82,7 @@ export class PrefetchService {
       import('@features/shop/shop-page.component'),
       import('@features/product/product-page.component'),
       import('@features/boxes/boxes-page.component'),
+      import('@features/build-box/build-box-page.component'),
       import('@features/cart/cart-page.component'),
       import('@features/account/account-page.component'),
     ];
