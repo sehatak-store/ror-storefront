@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  computed,
   forwardRef,
   input,
   output,
@@ -39,12 +40,12 @@ export interface SelectOption {
       <select
         [id]="inputId() || null"
         [attr.aria-label]="ariaLabel() || null"
-        [value]="value()"
+        [value]="current()"
         (change)="onSelect($event)"
         (blur)="touch()"
       >
         @for (option of options(); track option.value) {
-          <option [value]="option.value" [selected]="option.value === value()">
+          <option [value]="option.value" [selected]="option.value === current()">
             {{ option.label }}
           </option>
         }
@@ -109,15 +110,19 @@ export class SelectComponent implements ControlValueAccessor {
   readonly options = input.required<readonly SelectOption[]>();
   readonly ariaLabel = input<string>('');
   readonly inputId = input<string>('');
+  /** Two-way use: pass a value and listen to `valueChange` (no forms module). */
+  readonly value = input<string | null>(null);
   readonly valueChange = output<string>();
 
-  protected readonly value = signal('');
+  protected readonly current = computed(() => this.value() ?? this.#inner());
+
+  #inner = signal('');
 
   #onChange: (value: string) => void = () => undefined;
   protected touch: () => void = () => undefined;
 
   writeValue(value: string | null): void {
-    this.value.set(value ?? '');
+    this.#inner.set(value ?? '');
   }
 
   registerOnChange(fn: (value: string) => void): void {
@@ -130,7 +135,7 @@ export class SelectComponent implements ControlValueAccessor {
 
   protected onSelect(event: Event): void {
     const next = (event.target as HTMLSelectElement).value;
-    this.value.set(next);
+    this.#inner.set(next);
     this.#onChange(next);
     this.valueChange.emit(next);
   }
